@@ -20,6 +20,7 @@ import gzip
 import json
 import math
 import re
+import shutil
 import urllib.request
 from collections import Counter
 from pathlib import Path
@@ -78,7 +79,13 @@ def fichier_local(url):
     chemin = DOSSIER_CACHE / f"{quadkey_url}_{url.rsplit('/', 1)[-1]}"
     if not chemin.exists():
         print(f"  téléchargement de la tuile {quadkey_url} (une seule fois) ...")
-        urllib.request.urlretrieve(url, chemin)
+        # On écrit d'abord dans un fichier temporaire, renommé seulement une fois complet :
+        # un téléchargement interrompu ne laisse pas de tuile tronquée dans le cache.
+        # Le timeout coupe un téléchargement bloqué (plus de 120 s sans recevoir de données).
+        partiel = chemin.with_name(chemin.name + ".partiel")
+        with urllib.request.urlopen(url, timeout=120) as reponse, open(partiel, "wb") as fichier:
+            shutil.copyfileobj(reponse, fichier)
+        partiel.replace(chemin)
     return chemin
 
 
