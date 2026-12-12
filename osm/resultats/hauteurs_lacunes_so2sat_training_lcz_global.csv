@@ -1,0 +1,73 @@
+source,variables,region,n_patches,exactitude_equilibree_pct
+GBA,hauteur seule,toutes,199,23.60792271926758
+GBA,hauteur seule,Asie hors Chine,52,18.650793650793652
+GBA,hauteur seule,Caire,61,25.0
+GBA,hauteur seule,Chine,86,11.580009496676164
+GBA,densité seule,toutes,199,35.14846302324875
+GBA,densité seule,Asie hors Chine,52,37.67195767195767
+GBA,densité seule,Caire,61,28.125
+GBA,densité seule,Chine,86,22.01499118165785
+GBA,hauteur + densité,toutes,199,44.88257908236091
+GBA,hauteur + densité,Asie hors Chine,52,44.92063492063492
+GBA,hauteur + densité,Caire,61,45.3125
+GBA,hauteur + densité,Chine,86,26.594763261429932
+3D-GloBFP,hauteur seule,toutes,199,20.150241311219965
+3D-GloBFP,hauteur seule,Asie hors Chine,52,24.64285714285714
+3D-GloBFP,hauteur seule,Caire,61,17.1875
+3D-GloBFP,hauteur seule,Chine,86,23.269400352733687
+3D-GloBFP,densité seule,toutes,199,35.103425957797164
+3D-GloBFP,densité seule,Asie hors Chine,52,31.653439153439155
+3D-GloBFP,densité seule,Caire,61,25.937500000000004
+3D-GloBFP,densité seule,Chine,86,44.918769502102826
+3D-GloBFP,hauteur + densité,toutes,199,31.987344234500227
+3D-GloBFP,hauteur + densité,Asie hors Chine,52,31.16402116402116
+3D-GloBFP,hauteur + densité,Caire,61,28.125
+3D-GloBFP,hauteur + densité,Chine,86,28.977241893908563
+GHS-OBAT,hauteur seule,toutes,199,29.95707912101866
+GHS-OBAT,hauteur seule,Asie hors Chine,52,34.94708994708995
+GHS-OBAT,hauteur seule,Caire,61,23.4375
+GHS-OBAT,hauteur seule,Chine,86,30.79076787410121
+GHS-OBAT,densité seule,toutes,199,32.95376533727788
+GHS-OBAT,densité seule,Asie hors Chine,52,31.719576719576718
+GHS-OBAT,densité seule,Caire,61,37.5
+GHS-OBAT,densité seule,Chine,86,25.177214760548093
+GHS-OBAT,hauteur + densité,toutes,199,40.71538852238556
+GHS-OBAT,hauteur + densité,Asie hors Chine,52,38.74338624338625
+GHS-OBAT,hauteur + densité,Caire,61,34.375
+GHS-OBAT,hauteur + densité,Chine,86,39.51956993623661
+GBA (densité) + retenue actuelle,hauteur seule,toutes,199,20.31000736431623
+GBA (densité) + retenue actuelle,hauteur seule,Asie hors Chine,52,22.46031746031746
+GBA (densité) + retenue actuelle,hauteur seule,Caire,61,15.625
+GBA (densité) + retenue actuelle,hauteur seule,Chine,86,25.625593542260212
+GBA (densité) + retenue actuelle,densité seule,toutes,199,35.14846302324875
+GBA (densité) + retenue actuelle,densité seule,Asie hors Chine,52,37.67195767195767
+GBA (densité) + retenue actuelle,densité seule,Caire,61,28.125
+GBA (densité) + retenue actuelle,densité seule,Chine,86,22.01499118165785
+GBA (densité) + retenue actuelle,hauteur + densité,toutes,199,44.23899454599158
+GBA (densité) + retenue actuelle,hauteur + densité,Asie hors Chine,52,50.11904761904762
+GBA (densité) + retenue actuelle,hauteur + densité,Caire,61,39.0625
+GBA (densité) + retenue actuelle,hauteur + densité,Chine,86,28.678096594763264
+GBA (densité) + 3D-GloBFP dans la moyenne,hauteur seule,toutes,199,21.406738682334755
+GBA (densité) + 3D-GloBFP dans la moyenne,hauteur seule,Asie hors Chine,52,20.873015873015873
+GBA (densité) + 3D-GloBFP dans la moyenne,hauteur seule,Caire,61,20.3125
+GBA (densité) + 3D-GloBFP dans la moyenne,hauteur seule,Chine,86,24.919278252611587
+GBA (densité) + 3D-GloBFP dans la moyenne,densité seule,toutes,199,35.14846302324875
+GBA (densité) + 3D-GloBFP dans la moyenne,densité seule,Asie hors Chine,52,37.67195767195767
+GBA (densité) + 3D-GloBFP dans la moyenne,densité seule,Caire,61,28.125
+GBA (densité) + 3D-GloBFP dans la moyenne,densité seule,Chine,86,22.01499118165785
+GBA (densité) + 3D-GloBFP dans la moyenne,hauteur + densité,toutes,199,40.49177424080026
+GBA (densité) + 3D-GloBFP dans la moyenne,hauteur + densité,Asie hors Chine,52,38.47883597883598
+GBA (densité) + 3D-GloBFP dans la moyenne,hauteur + densité,Caire,61,34.375
+GBA (densité) + 3D-GloBFP dans la moyenne,hauteur + densité,Chine,86,31.396350563017233
+GBA (densité) + les deux dans la moyenne,hauteur seule,toutes,199,29.939774626933733
+GBA (densité) + les deux dans la moyenne,hauteur seule,Asie hors Chine,52,36.70634920634921
+GBA (densité) + les deux dans la moyenne,hauteur seule,Caire,61,29.6875
+GBA (densité) + les deux dans la moyenne,hauteur seule,Chine,86,28.154083570750238
+GBA (densité) + les deux dans la moyenne,densité seule,toutes,199,35.14846302324875
+GBA (densité) + les deux dans la moyenne,densité seule,Asie hors Chine,52,37.67195767195767
+GBA (densité) + les deux dans la moyenne,densité seule,Caire,61,28.125
+GBA (densité) + les deux dans la moyenne,densité seule,Chine,86,22.01499118165785
+GBA (densité) + les deux dans la moyenne,hauteur + densité,toutes,199,41.57438549249364
+GBA (densité) + les deux dans la moyenne,hauteur + densité,Asie hors Chine,52,45.357142857142854
+GBA (densité) + les deux dans la moyenne,hauteur + densité,Caire,61,37.5
+GBA (densité) + les deux dans la moyenne,hauteur + densité,Chine,86,26.52353819020486

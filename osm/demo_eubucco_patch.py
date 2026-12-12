@@ -12,11 +12,16 @@ DuckDB ne lit que les morceaux du fichier dont la boîte englobante touche le pa
 
 Dépendances : pip install duckdb pandas shapely
 """
+import json
+import urllib.request
 from collections import Counter
+from functools import lru_cache
+from pathlib import Path
 
 import duckdb
 import pandas as pd
 import shapely
+from shapely.geometry import Point, shape
 
 from demo_osm_patch import EXEMPLES, emprise
 
@@ -36,6 +41,41 @@ HAUTEUR_PAR_ETAGE_M = 3  # pour convertir un nombre d'étages en hauteur quand l
 def region_nuts(nom_lieu):
     """Étape 2 : code NUTS2 du lieu, ou None s'il est hors d'Europe (EUBUCCO ne couvre que l'Europe)."""
     return REGIONS_NUTS.get(nom_lieu)
+
+
+# Polygones NUTS2 d'Eurostat (GISCO), pour trouver la région d'un point quelconque.
+# NUTS 2021 ne contient plus le Royaume-Uni : on se rabat sur NUTS 2016 pour Londres.
+URL_NUTS = "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_20M_{annee}_4326_LEVL_2.geojson"
+DOSSIER_CACHE = Path(__file__).parent / "cache" / "nuts"
+
+
+@lru_cache(maxsize=None)
+def polygones_nuts(annee):
+    """Les régions NUTS2 d'une version (2021 ou 2016) : liste de (code, polygone), téléchargée une fois."""
+    DOSSIER_CACHE.mkdir(parents=True, exist_ok=True)
+    chemin = DOSSIER_CACHE / f"nuts2_{annee}.geojson"
+    if not chemin.exists():
+        urllib.request.urlretrieve(URL_NUTS.format(annee=annee), chemin)
+    donnees = json.loads(chemin.read_text(encoding="utf-8"))
+    return [(f["properties"]["NUTS_ID"], shape(f["geometry"])) for f in donnees["features"]]
+
+
+def region_nuts_point(lat, lon):
+    """Code NUTS2 du point (ex : FR10 pour Paris), ou None hors d'Europe.
+
+    Les polygones au 1/20 000 000 sont simplifiés : un point sur une côte ou une frontière
+    peut tomber à côté. On prend alors la région la plus proche, à moins de 5 km environ.
+    """
+    point = Point(lon, lat)
+    for annee in (2021, 2016):
+        regions = polygones_nuts(annee)
+        for code, polygone in regions:
+            if polygone.contains(point):
+                return code
+        code, polygone = min(regions, key=lambda r: r[1].distance(point))
+        if polygone.distance(point) < 0.05:
+            return code
+    return None
 
 
 def connexion_eubucco():
@@ -63,6 +103,9 @@ WITH carre AS (
 SELECT
     b.height, b.floors, b.height_source,
     b.type, b.subtype, b.construction_year,
+    b.height_confidence_lower, b.height_confidence_upper, b.geometry_source, b.floors_source,
+    ST_Area(b.geometry::GEOMETRY) AS surface_entiere_m2,
+    ST_AsWKB(ST_Transform(b.geometry::GEOMETRY, 'EPSG:3035', 'EPSG:4326', always_xy := true)) AS entiere_wkb,
     ST_Area(ST_Intersection(b.geometry::GEOMETRY, c.g)) AS surface_m2,
     ST_AsWKB(ST_Transform(ST_Intersection(b.geometry::GEOMETRY, c.g),
                           'EPSG:3035', 'EPSG:4326', always_xy := true)) AS geometrie_wkb
@@ -73,7 +116,7 @@ WHERE b.bbox.xmax >= ST_XMin(c.g) AND b.bbox.xmin <= ST_XMax(c.g)   -- b) pré-f
 """
 
 
-def batiments_eubucco(bbox, nuts_id):
+def batiments_eubucco(bbox, nuts_id, con=None):
     """Étape 3 : bâtiments EUBUCCO du carré, au format commun aux trois sources.
 
     Chaque bâtiment est un dictionnaire :
@@ -82,7 +125,7 @@ def batiments_eubucco(bbox, nuts_id):
       + les attributs propres à EUBUCCO (type, sous-type, année, origine de la hauteur)
     """
     s, w, n, e = bbox
-    con = connexion_eubucco()
+    con = con or connexion_eubucco()        # on peut réutiliser une connexion déjà ouverte
     table = con.execute(REQUETE, [w, s, e, n, URL_EUBUCCO.format(nuts=nuts_id)]).df()
 
     batiments = []
@@ -101,6 +144,16 @@ def batiments_eubucco(bbox, nuts_id):
             "type": ligne.type,
             "sous_type": ligne.subtype,
             "annee": ligne.construction_year,
+            # Intervalle de confiance de la hauteur, donné quand elle est estimée par le modèle d'EUBUCCO
+            "hauteur_ic": (float(ligne.height_confidence_lower), float(ligne.height_confidence_upper))
+                          if pd.notna(ligne.height_confidence_lower) and pd.notna(ligne.height_confidence_upper)
+                          else None,
+            "origine_geometrie": ligne.geometry_source,
+            # Nombre d'étages et son origine : en Espagne, la hauteur est estimée mais les étages viennent du cadastre
+            "etages": float(ligne.floors) if pd.notna(ligne.floors) else None,
+            "origine_etages": ligne.floors_source,
+            "surface_entiere_m2": ligne.surface_entiere_m2,
+            "geometrie_entiere": shapely.from_wkb(bytes(ligne.entiere_wkb)),   # non découpée
         })
     return batiments
 

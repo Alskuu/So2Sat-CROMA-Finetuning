@@ -1,0 +1,1087 @@
+ligne,nb_detecteurs,nb_signalent,detecteurs_signalent,change_un_detecteur,change,annee_changement,DW_change,DW_annee,DW_ampleur_pts,Esri_change,Esri_annee,Esri_ampleur_pts,OB_change,OB_annee,OB_ampleur_pts,ville,climat,lcz,dans_A,lat,lon
+14,3,0,,False,False,,False,,,False,,,False,,,islamabad,subtropical humide,9,False,33.68565332096008,72.83028091145476
+128,2,1,DW,True,False,2020.0,True,2020.0,20.2,False,,,,,,washingtondc,subtropical humide,9,False,38.87545888980974,-77.34152718489045
+193,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,8,True,-22.81346071443906,-43.28548810023839
+363,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,3,False,49.199720701145,-122.85897090612974
+496,2,0,,False,False,,False,,,False,,,,,,beijing,continental,9,True,40.074596471627515,116.52598667550703
+808,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,2,False,22.696339963688533,114.13009368368013
+864,2,0,,False,False,,False,,,False,,,,,,amsterdam,océanique,10,False,52.403995775802244,4.766983473065408
+909,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,2,False,35.70447732187685,139.79946975349458
+1124,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.546927740550315,121.10692952360614
+1208,3,2,DW+Esri,True,True,2023.0,True,2023.0,18.1,True,2024.0,29.2,False,,,islamabad,subtropical humide,9,False,33.64831674331253,73.13957766518439
+1501,2,0,,False,False,,False,,,False,,,,,,washingtondc,subtropical humide,6,False,38.812748725718,-76.98131243892027
+1797,3,0,,False,False,,False,,,False,,,False,,,orangitown,aride,7,False,24.936869237787924,66.99189497342559
+2217,2,0,,False,False,,False,,,False,,,,,,nanjing,subtropical humide,8,False,32.00523786521399,119.0418545687548
+2604,2,1,DW,True,False,2018.0,True,2018.0,32.7,False,,,,,,london,océanique,6,False,51.2702594662565,0.18602316311896555
+2611,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,1,False,36.06419960149184,120.38059912126648
+2944,2,0,,False,False,,False,,,False,,,,,,changsha,subtropical humide,9,False,28.379875411040718,112.91038147533385
+3062,2,0,,False,False,,False,,,False,,,,,,wuhan,subtropical humide,5,False,30.626190616703187,114.3957118097105
+3330,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,8,False,45.40297393529975,9.24603896366032
+3656,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,3,False,-23.5629292618797,-46.94156559689214
+3978,2,0,,False,False,,False,,,False,,,,,,amsterdam,océanique,5,False,52.35627153872573,4.997107956491139
+4458,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,4,False,22.653751344233942,114.02206900278954
+4508,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,9,False,-23.644473752136204,-46.685963606596744
+5592,3,0,,False,False,,False,,,False,,,False,,,cairo,aride,2,False,30.09645124110164,31.25338055204289
+5808,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,4,False,22.53689946661847,114.04790110956745
+7001,3,0,,False,False,,False,,,False,,,False,,,islamabad,subtropical humide,8,False,33.56973556777879,73.07232271493042
+7270,2,0,,False,False,,False,,,False,,,,,,newyork,subtropical humide,6,False,40.74092460332773,-73.51841074640483
+7466,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,3,False,49.15195375079163,-122.79739483914638
+7600,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,8,False,30.980695914845747,121.43535915710956
+8579,2,0,,False,False,,False,,,False,,,,,,washingtondc,subtropical humide,6,False,38.77633259055962,-77.05512388493247
+8913,2,0,,False,False,,False,,,False,,,,,,paris,océanique,8,False,48.7523030427969,2.365819169966537
+9114,2,0,,False,False,,False,,,False,,,,,,amsterdam,océanique,2,False,52.36526369119149,4.94316588930607
+9235,3,0,,False,False,,False,,,False,,,False,,,cairo,aride,5,True,29.97537609523246,31.048242534329063
+9631,2,0,,False,False,,False,,,False,,,,,,wuhan,subtropical humide,10,False,30.6049196385614,114.45021137014399
+9670,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,9,False,35.04216366042381,135.6860003152325
+9815,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,8,False,38.62588332886497,-9.152557985816255
+9910,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,8,False,40.457569479268244,-3.4958245446547993
+10072,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,8,False,34.00095044587671,-118.1483822154253
+11922,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.68603766628802,121.09923892280719
+12135,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,2,False,41.838994233738326,12.598483775991914
+12913,2,0,,False,False,,False,,,False,,,,,,changsha,subtropical humide,2,False,28.194958116796176,113.03032864909964
+13346,2,1,DW,True,False,2018.0,True,2018.0,20.0,False,,,,,,hongkong,subtropical humide,1,False,22.282715977656455,114.12661800942978
+13556,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,3,False,35.00129304539094,135.73606850771597
+13674,2,2,DW+Esri,True,True,2018.0,True,2018.0,54.1,True,2020.0,84.3,,,,amsterdam,océanique,9,False,52.23677191468509,5.145524045133469
+13753,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,2,False,47.37622722045093,8.515567015232515
+13839,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,3,False,22.625206191340165,114.04018424042457
+14212,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,2,False,45.47953846435695,9.219502319887495
+14239,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,2,False,40.76625833179999,29.93442417742276
+14431,2,0,,False,False,,False,,,False,,,,,,london,océanique,2,False,51.510334087526715,-0.1357770190838491
+14719,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,6,False,45.502780992362325,9.291274511184906
+15954,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,2,False,52.51628257479551,13.394165621666197
+16011,2,0,,False,False,,False,,,False,,,,,,paris,océanique,4,False,48.89540337289544,2.3776544877890355
+16038,3,0,,False,False,,False,,,False,,,False,,,islamabad,subtropical humide,3,False,33.67430199212099,73.06999195220145
+16277,2,1,Esri,True,False,2018.0,False,,,True,2018.0,12.5,,,,wuhan,subtropical humide,10,False,30.397137621463408,114.85158257101722
+16708,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,10,False,51.021010079587995,6.975816997410734
+16883,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.519408181287645,121.05706965634292
+16914,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,5,False,52.40588076924493,13.048279141168848
+17295,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,6,False,49.21323105799943,-122.87403619366616
+17971,2,0,,False,False,,False,,,False,,,,,,melbourne,océanique,8,False,-37.93078133528443,145.13756341454342
+18242,2,0,,False,False,,False,,,False,,,,,,nanjing,subtropical humide,8,False,32.31561075431645,118.79707337753061
+20297,2,0,,False,False,,False,,,False,,,,,,dongying,continental,5,False,37.425877608595194,118.66388625662002
+20575,2,0,,False,False,,False,,,False,,,,,,london,océanique,6,True,51.374649755560135,-0.2299682729591418
+20825,2,1,DW,True,False,2018.0,True,2018.0,39.5,False,,,,,,changsha,subtropical humide,4,False,28.238164676486907,112.97612233609964
+21182,2,1,DW,True,False,2022.0,True,2022.0,10.0,False,,,,,,qingdao,continental,8,False,36.26602761899417,120.33714403136725
+21856,2,0,,False,False,,False,,,False,,,,,,hongkong,subtropical humide,10,False,22.344801750990097,114.08919664661741
+22539,2,0,,False,False,,False,,,False,,,,,,newyork,subtropical humide,8,False,40.95567798978809,-74.06969871209135
+22783,2,0,,False,False,,False,,,False,,,,,,dongying,continental,5,False,37.45617665562051,118.62385708646143
+23369,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,4,False,36.11377379511856,120.42227325154656
+23399,2,0,,False,False,,False,,,False,,,,,,melbourne,océanique,8,False,-37.69027494077837,145.03359177572574
+23498,2,0,,False,False,,False,,,False,,,,,,amsterdam,océanique,6,False,52.37699839969816,4.827612156015038
+23549,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,4,False,40.29471912038632,-3.7828930403034198
+24009,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,10,False,36.05516499086588,120.18111236862185
+24361,3,0,,False,False,,False,,,False,,,False,,,capetown,méditerranéen,3,False,-34.02298777423708,18.60212320684606
+24695,2,0,,False,False,,False,,,False,,,,,,beijing,continental,6,False,39.77889234850664,116.48364730596636
+25832,2,0,,False,False,,False,,,False,,,,,,wuhan,subtropical humide,8,False,30.608134642593853,114.10841101168533
+25902,2,0,,False,False,,False,,,False,,,,,,wuhan,subtropical humide,8,False,30.467592576967526,114.46096733948545
+26313,2,1,DW,True,False,2022.0,True,2022.0,19.2,False,,,,,,newyork,subtropical humide,9,False,41.05603950686744,-73.65178107698458
+26805,2,0,,False,False,,False,,,False,,,,,,dongying,continental,10,False,37.403394647895155,118.52668561769693
+27086,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,2,False,47.38173484508884,8.542012880409592
+27100,2,0,,False,False,,False,,,False,,,,,,dongying,continental,3,False,37.34383545266128,118.46113148242766
+27123,2,0,,False,False,,False,,,False,,,,,,changsha,subtropical humide,5,False,28.293935467560996,112.98836641459702
+27313,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,2,False,38.77733663264215,-9.102225355201925
+27368,2,0,,False,False,,False,,,False,,,,,,hongkong,subtropical humide,1,False,22.278109491334902,114.17790680236413
+27715,2,1,DW,True,False,2024.0,True,2024.0,41.8,False,,,,,,shanghai,subtropical humide,10,False,31.360235552916095,121.73924478437415
+27971,2,0,,False,False,,False,,,False,,,,,,wuhan,subtropical humide,10,False,30.626564924731724,114.44993735899475
+28405,2,0,,False,False,,False,,,False,,,,,,nanjing,subtropical humide,8,False,32.15341228044072,118.84901491744488
+29578,3,0,,False,False,,False,,,False,,,False,,,cairo,aride,8,False,29.94851538871118,31.32538867323794
+30101,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,3,False,49.26906222983247,-123.04297157471849
+30160,2,1,Esri,True,False,2020.0,False,,,True,2020.0,14.1,,,,washingtondc,subtropical humide,9,False,38.6544901130976,-77.01486473907387
+30199,3,1,DW,True,False,2022.0,True,2022.0,34.9,False,,,False,,,cairo,aride,1,True,30.010548707357138,31.172989597694677
+30506,3,1,OB,True,False,2019.0,False,,,False,,,True,2019.0,6.8,capetown,méditerranéen,7,True,-33.978367851740245,18.579568426634193
+30915,2,0,,False,False,,False,,,False,,,,,,london,océanique,6,False,51.273644987098265,0.17721253589234326
+31136,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,8,False,45.408582365155894,9.114439176221305
+31316,2,0,,False,False,,False,,,False,,,,,,nanjing,subtropical humide,5,False,31.90744502459769,118.83033164302279
+31425,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,6,False,52.41508300269826,13.233154264678706
+31832,2,0,,False,False,,False,,,False,,,,,,washingtondc,subtropical humide,8,False,38.8789049241573,-76.84827789531764
+32075,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,1,False,47.39060688796047,8.511460146156173
+32227,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,6,False,47.32835783321328,8.474976970745086
+32339,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,3,False,-22.798692106788646,-43.42983447830348
+32519,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,4,False,40.47992894061597,-3.70127488984751
+33673,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,1,False,34.067259255380954,-118.44510237933639
+34076,2,0,,False,False,,False,,,False,,,,,,changsha,subtropical humide,8,False,28.32118770406072,112.84712331787
+34733,2,0,,False,False,,False,,,False,,,,,,paris,océanique,3,True,48.43434537022729,2.1642876212642834
+35515,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.538787280988329,121.10607112111495
+35679,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,1,False,35.68996578198915,139.79084607419196
+36774,2,0,,False,False,,False,,,False,,,,,,changsha,subtropical humide,4,False,28.138172508669335,112.89996707871124
+36801,2,0,,False,False,,False,,,False,,,,,,london,océanique,5,False,51.58734263112041,0.02352227642885181
+36811,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,8,False,51.1539910152318,6.771222622617276
+36855,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,8,False,52.28644398576822,13.003681285019502
+37509,3,1,DW,True,False,2018.0,True,2018.0,40.6,False,,,False,,,riodejaneiro,tropical,10,False,-22.915291485173515,-43.74535928649306
+37562,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.68149661169893,121.09649309056125
+37574,3,0,,False,False,,False,,,False,,,False,,,islamabad,subtropical humide,3,False,33.53941352896648,72.98038866323522
+38307,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,5,False,47.36114241856017,8.568677120320071
+38660,2,0,,False,False,,False,,,False,,,,,,changsha,subtropical humide,2,False,28.20321306057567,113.02131713080244
+38687,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,3,False,-23.535275041356876,-46.50337379816938
+38884,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,8,False,34.000169340783444,-118.13537830210544
+39723,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,3,False,-23.542365671187177,-46.517167554051646
+39793,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,2,False,41.01257531105119,28.933401853518134
+40768,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,10,False,40.76782636704491,29.7615309542789
+40927,3,0,,False,False,,False,,,False,,,False,,,orangitown,aride,7,False,24.956805533232192,66.99751304334973
+41478,3,0,,False,False,,False,,,False,,,False,,,cairo,aride,9,False,29.81520840464075,31.205523310421945
+41479,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,2,False,40.99876286805915,28.8973303536037
+42912,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,6,False,-22.80602727387576,-43.638223634053155
+42919,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,2,False,41.924435880929124,12.467452470780989
+43044,3,1,Esri,True,False,2020.0,False,,,True,2020.0,25.4,False,,,cairo,aride,8,False,29.879838339955,31.317219429124123
+43381,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,4,False,-22.971639863245418,-43.38492948725797
+43568,2,1,Esri,True,False,2021.0,False,,,True,2021.0,12.2,,,,newyork,subtropical humide,9,False,40.74386410896187,-74.48129229437237
+43617,2,0,,False,False,,False,,,False,,,,,,beijing,continental,4,False,39.996909145334726,116.47849469356929
+43748,2,0,,False,False,,False,,,False,,,,,,dongying,continental,5,False,37.45499429025864,118.64418140969559
+43995,2,1,DW,True,False,2018.0,True,2018.0,50.4,False,,,,,,changsha,subtropical humide,4,False,28.23637508036316,112.97507039156311
+44366,2,0,,False,False,,False,,,False,,,,,,wuhan,subtropical humide,10,False,30.657438702225946,114.44164884327036
+44749,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,3,False,-23.545179282554106,-46.506425003657526
+44926,3,2,DW+Esri,True,True,2021.0,True,2023.0,11.9,True,2021.0,12.4,False,,,capetown,méditerranéen,9,False,-34.12933940400054,18.895108002972435
+44984,3,0,,False,False,,False,,,False,,,False,,,capetown,méditerranéen,9,False,-34.10215427472556,18.37338288317344
+45555,3,0,,False,False,,False,,,False,,,False,,,orangitown,aride,7,False,24.928905774812026,67.00390433804675
+46041,3,0,,False,False,,False,,,False,,,False,,,islamabad,subtropical humide,7,False,33.75912692001475,72.75394414880896
+46466,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,8,False,22.676005132105743,114.15386027710173
+47119,2,0,,False,False,,False,,,False,,,,,,paris,océanique,6,False,48.650653507702415,2.367094944399168
+47228,2,0,,False,False,,False,,,False,,,,,,newyork,subtropical humide,9,False,41.01895452897816,-74.09735350937244
+47741,3,0,,False,False,,False,,,False,,,False,,,cairo,aride,8,False,30.14127734098702,31.30034263154788
+47999,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,2,False,22.56101445596123,113.89094360169504
+49139,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,6,False,34.13810214499898,-118.55150222297178
+49140,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,3,False,38.701118605251736,-9.36317120061658
+49848,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,10,False,50.84187290352917,6.966534972544366
+50561,3,0,,False,False,,False,,,False,,,False,,,cairo,aride,2,False,29.98022555102658,31.265782303077902
+51231,3,0,,False,False,,False,,,False,,,False,,,capetown,méditerranéen,6,False,-34.109300486403924,18.831650363506583
+52806,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.519385108603682,121.05428688657751
+53270,3,0,,False,False,,False,,,False,,,False,,,cairo,aride,2,False,30.238189912335237,31.477405485106075
+53676,2,0,,False,False,,False,,,False,,,,,,newyork,subtropical humide,1,False,40.74686172452429,-73.9837780541015
+53815,2,0,,False,False,,False,,,False,,,,,,nanjing,subtropical humide,10,False,32.26721936130646,118.77488734478142
+54340,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,6,False,22.734076449662286,114.07092567177632
+54890,2,0,,False,False,,False,,,False,,,,,,nanjing,subtropical humide,8,False,31.95042949244532,118.78886773862708
+54981,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,6,False,47.300045496627284,8.39059970251513
+56012,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,4,False,40.4754247502422,-3.7012280240802333
+56092,3,0,,False,False,,False,,,False,,,False,,,orangitown,aride,7,False,24.933431868403922,67.00482147496028
+56885,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,3,False,-23.605057560761296,-46.47770899717306
+56946,2,0,,False,False,,False,,,False,,,,,,amsterdam,océanique,2,False,52.3826220536121,4.870457211169811
+57079,2,0,,False,False,,False,,,False,,,,,,london,océanique,10,False,51.457148890659084,0.2537203417254761
+57813,2,0,,False,False,,False,,,False,,,,,,paris,océanique,6,False,48.80395494447217,2.2766466459776438
+58140,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,8,False,51.15755794631672,6.7696204872346994
+58437,2,0,,False,False,,False,,,False,,,,,,dongying,continental,8,False,37.5783663710553,118.58574063732848
+58483,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,4,False,34.06739417500849,-118.35408247166755
+58496,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,8,False,45.42118539225074,9.113186445849564
+58575,2,1,Esri,True,False,2018.0,False,,,True,2018.0,16.9,,,,london,océanique,10,False,51.50562095217623,0.13694860843855353
+58614,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,4,False,36.06596685176886,120.42050445087938
+59283,2,0,,False,False,,False,,,False,,,,,,melbourne,océanique,9,False,-37.74330900414566,144.58960466629637
+59409,2,0,,False,False,,False,,,False,,,,,,newyork,subtropical humide,6,False,40.7337352889337,-73.51975449786687
+59578,2,1,Esri,True,False,2022.0,False,,,True,2022.0,8.7,,,,hongkong,subtropical humide,4,False,22.351216996731896,114.13105602642584
+60213,3,2,DW+Esri,True,True,2020.0,True,2020.0,22.7,True,2020.0,15.8,False,,,islamabad,subtropical humide,9,False,33.71960097428463,73.40027149831096
+61013,2,1,DW,True,False,2021.0,True,2021.0,38.6,False,,,,,,newyork,subtropical humide,9,False,41.07754681400892,-74.10250445125773
+61327,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,3,False,-23.63315608873489,-46.55937937168578
+61456,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,8,True,47.381287778234906,8.674497105215274
+62279,2,1,DW,True,False,2018.0,True,2018.0,42.8,False,,,,,,vancouver,océanique,8,False,49.18717918961846,-122.91115562702562
+62753,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,10,False,31.34026782962677,121.55661829628497
+62833,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,2,False,41.915722935244915,12.440064868588767
+62849,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,5,False,38.75566916757695,-9.14017401412369
+63249,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,3,False,35.73307032138841,139.68846691999153
+63268,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,3,True,-22.79416241916261,-43.33930049308004
+63497,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,8,False,34.831519809334345,135.61863207585185
+63858,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,8,False,38.78226838877292,-9.348615306322486
+63902,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,4,False,31.401046353888255,121.43158195647828
+64062,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,8,False,22.702503937065813,114.0229605471278
+64496,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,3,False,33.93327126996028,-118.15288250441426
+64676,2,0,,False,False,,False,,,False,,,,,,london,océanique,6,False,51.62072845259153,-0.07691922760443592
+64749,2,0,,False,False,,False,,,False,,,,,,paris,océanique,8,False,48.91067310369566,2.373370557650826
+65999,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,2,False,45.48051585283296,9.17472258705731
+66058,2,0,,False,False,,False,,,False,,,,,,hongkong,subtropical humide,4,False,22.376574913426772,113.98315332306342
+66454,2,0,,False,False,,False,,,False,,,,,,melbourne,océanique,8,False,-37.81963727526318,144.80636733017883
+66800,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,6,False,38.76016507969444,-9.148239585517322
+67023,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,2,False,22.570955893690748,113.89169219670552
+67197,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.522149811767827,121.06075639897355
+67303,2,0,,False,False,,False,,,False,,,,,,paris,océanique,2,False,48.877285430766904,2.3546937077995067
+67728,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,10,False,51.21193626582945,6.6982624343538015
+68043,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,3,False,34.92044272747853,135.68389107855742
+68120,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,2,False,40.42762256831646,-3.7101623826402705
+68137,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,3,False,35.703287958607476,139.68563899612892
+68229,3,0,,False,False,,False,,,False,,,False,,,islamabad,subtropical humide,6,False,33.609666545390574,73.08867761968129
+68485,2,0,,False,False,,False,,,False,,,,,,nanjing,subtropical humide,10,False,32.164043698574694,118.92239336196761
+68504,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,5,False,41.91047837784883,12.57169140250301
+69078,2,1,DW,True,False,2025.0,True,2025.0,8.4,False,,,,,,shanghai,subtropical humide,10,False,31.36738645433621,121.56146089377262
+69314,2,0,,False,False,,False,,,False,,,,,,wuhan,subtropical humide,2,False,30.66399947147482,114.56598766283231
+69327,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.519369708495535,121.05243170945977
+69419,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,8,False,52.369625464323356,13.524348297650503
+69470,3,1,DW,True,False,2023.0,True,2023.0,9.5,False,,,False,,,saopaulo,subtropical humide,4,False,-23.631369700469897,-46.727940368340796
+69549,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,3,False,-23.55244093358353,-46.502589418787906
+69848,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,8,False,52.37221133254777,13.515448158897955
+70374,2,0,,False,False,,False,,,False,,,,,,nanjing,subtropical humide,8,False,31.833208909171134,118.58162396646078
+70539,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,2,False,38.71239846105307,-9.151591489280788
+71770,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,4,False,31.254119826088704,121.44136749941649
+73025,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,5,False,22.62720760321057,114.05083574360114
+73057,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,3,False,-23.663915039648685,-46.80385327058392
+73915,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,6,False,34.13718689705546,-118.55256995313708
+74083,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,5,False,34.9144733547763,135.77689120942276
+75156,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,2,False,31.278147724286963,121.4892898547071
+75197,3,0,,False,False,,False,,,False,,,False,,,capetown,méditerranéen,6,False,-34.01908261882761,18.45281709213059
+75419,2,0,,False,False,,False,,,False,,,,,,nanjing,subtropical humide,4,False,32.14697595572914,118.73014588732589
+76471,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,8,False,45.41220561871453,9.088886775931819
+76571,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,3,False,34.868410373951434,135.78849264200235
+77466,2,1,DW,True,False,2019.0,True,2019.0,16.0,False,,,,,,cologne,océanique,4,True,50.90453319978027,6.949581603291504
+77840,3,0,,False,False,,False,,,False,,,False,,,capetown,méditerranéen,3,False,-34.130295862413305,18.84629341493534
+78086,2,0,,False,False,,False,,,False,,,,,,dongying,continental,10,False,37.564529391827705,118.47109305232038
+78255,2,0,,False,False,,False,,,False,,,,,,newyork,subtropical humide,6,False,40.66304599567208,-74.35415216607285
+78510,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,8,False,33.99462836108787,-118.14937985071703
+78853,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,3,False,35.03460790541223,135.7440412232342
+78950,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,8,False,22.673620131737994,113.92730724591459
+79323,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,8,False,47.49307230313271,8.758774088190304
+79507,2,1,DW,True,False,2020.0,True,2020.0,26.0,False,,,,,,vancouver,océanique,10,False,49.31488317077404,-123.12006116277833
+79851,2,1,Esri,True,False,2018.0,False,,,True,2018.0,12.1,,,,cologne,océanique,9,True,50.942267617924394,7.343656424385364
+80681,2,0,,False,False,,False,,,False,,,,,,newyork,subtropical humide,8,False,40.775561256037406,-74.07577105828014
+80813,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,8,False,35.63329008961593,139.89772029387737
+80878,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,5,False,31.241605312431414,121.5276713392449
+80987,3,0,,False,False,,False,,,False,,,False,,,capetown,méditerranéen,10,False,-33.853376391439255,18.550682754947058
+81135,3,0,,False,False,,False,,,False,,,False,,,capetown,méditerranéen,9,False,-34.1189306404132,18.919216371839713
+81283,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,8,False,31.177647185275372,121.11946148483867
+82035,3,3,DW+Esri+OB,True,True,2019.0,True,2024.0,41.8,True,2019.0,100.0,True,2023.0,13.3,cairo,aride,6,False,30.037578757639395,31.044950319825336
+83026,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,4,False,-23.632305287222078,-46.72501232585782
+83105,3,2,DW+OB,True,True,2022.0,True,2023.0,8.2,False,,,True,2022.0,10.4,cairo,aride,8,False,30.165530484270977,31.224129153584006
+83781,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,5,False,47.359382202921516,8.579285510210871
+83782,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,5,False,41.78977894366512,12.446288436455573
+84229,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,8,False,45.51702891289748,9.346403355087539
+84285,2,0,,False,False,,False,,,False,,,,,,washingtondc,subtropical humide,6,False,38.7286818747069,-77.0491562663148
+84782,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,3,False,34.982565379223196,135.700841392921
+84844,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,5,False,41.81939199797794,12.441499673894853
+85682,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,3,False,34.82891315634954,135.59892818532592
+85693,2,0,,False,False,,False,,,False,,,,,,paris,océanique,6,False,48.69011250164139,2.344859833660565
+86009,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,8,False,35.62046561383852,139.78305979300927
+86229,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,2,True,-23.009663012425623,-43.30740704690661
+86531,3,0,,False,False,,False,,,False,,,False,,,orangitown,aride,7,False,24.93057798115813,66.99397702646054
+86533,3,0,,False,False,,False,,,False,,,False,,,capetown,méditerranéen,6,False,-34.02178560402953,18.452736295645835
+86562,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,8,False,51.16910607749597,6.907825716106348
+86682,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,6,False,38.70405270847419,-9.279231306634141
+86865,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,5,False,47.36025255981284,8.571332927574723
+87021,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,4,False,-22.968067604562766,-43.38887307833261
+87970,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,5,False,41.919093174668596,12.553277228567891
+88005,2,0,,False,False,,False,,,False,,,,,,amsterdam,océanique,10,False,52.41545698964118,4.782146495854492
+88273,2,0,,False,False,,False,,,False,,,,,,newyork,subtropical humide,2,False,40.80784537470997,-73.95320887816014
+88538,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.537009929117334,121.1097972891407
+88725,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,8,False,45.51525175963172,9.338710551868408
+89126,2,0,,False,False,,False,,,False,,,,,,beijing,continental,3,False,39.97062756516056,116.68596251065445
+89851,2,0,,False,False,,False,,,False,,,,,,paris,océanique,2,False,48.868993924250105,2.320709512818891
+90161,3,0,,False,False,,False,,,False,,,False,,,orangitown,aride,7,False,24.92976853424286,67.00092034261081
+90381,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,4,False,41.07685675661437,28.682932643901076
+90709,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,2,False,38.70969788868234,-9.149285469358201
+90732,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,4,False,40.44844221794791,-3.6938719982212302
+90744,2,0,,False,False,,False,,,False,,,,,,changsha,subtropical humide,8,False,28.237690234228694,113.12793603839967
+91138,2,0,,False,False,,False,,,False,,,,,,paris,océanique,2,False,48.85105139546437,2.329131156732381
+91179,2,1,DW,True,False,2018.0,True,2018.0,28.1,False,,,,,,wuhan,subtropical humide,10,False,30.636500651158933,114.44924766233002
+91436,2,0,,False,False,,False,,,False,,,,,,hongkong,subtropical humide,5,False,22.248323480051006,114.17820314998568
+91639,2,2,DW+Esri,True,True,2021.0,True,2021.0,19.0,True,2021.0,9.4,,,,washingtondc,subtropical humide,9,False,38.71441040433635,-76.93489045874065
+91649,2,2,DW+Esri,True,True,2018.0,True,2018.0,64.0,True,2018.0,97.9,,,,amsterdam,océanique,9,False,52.23843549215888,5.152927815370662
+91730,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,8,False,41.901086903965584,12.5961572613367
+91820,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,2,False,45.46249746943641,9.184899895211005
+92108,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,2,True,31.318348585808337,121.45607264671845
+92253,3,1,OB,True,False,2019.0,False,,,False,,,True,2019.0,5.4,capetown,méditerranéen,9,False,-33.823326471487206,18.72330458452694
+92623,2,1,DW,True,False,2020.0,True,2020.0,15.1,False,,,,,,nanjing,subtropical humide,3,False,32.022318955315335,119.10045940928205
+92719,2,0,,False,False,,False,,,False,,,,,,dongying,continental,4,False,37.44741858179714,118.46653541618655
+93287,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,10,False,31.36103385667508,121.72872056471772
+93569,2,2,DW+Esri,True,True,2020.0,True,2020.0,11.2,True,2022.0,12.0,,,,hongkong,subtropical humide,4,False,22.349145389332815,114.09802407704821
+94346,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,3,False,33.917962262013056,-118.15051277544814
+94481,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,6,False,40.349322743053115,-3.263057333321549
+94940,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.691383303267123,121.08990872365209
+95152,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,3,False,-22.741387531885042,-43.48112182549589
+95477,2,0,,False,False,,False,,,False,,,,,,dongying,continental,10,False,37.55886739246758,118.49136022642236
+95629,2,0,,False,False,,False,,,False,,,,,,changsha,subtropical humide,3,False,28.27544428471857,113.07874130116598
+96556,2,0,,False,False,,False,,,False,,,,,,paris,océanique,6,False,48.91287507943599,2.452502837454311
+96726,2,1,DW,True,False,2021.0,True,2021.0,9.0,False,,,,,,melbourne,océanique,3,False,-37.456645883003574,144.67458021205357
+96802,3,0,,False,False,,False,,,False,,,False,,,capetown,méditerranéen,8,False,-33.939301019459656,18.564449291593355
+96943,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,8,False,22.643492430218785,113.8171451806396
+97320,2,0,,False,False,,False,,,False,,,,,,newyork,subtropical humide,3,False,40.73791898733954,-74.22433482560243
+97354,3,1,Esri,True,False,2018.0,False,,,True,2018.0,37.5,False,,,orangitown,aride,7,False,24.922334769239853,66.98520076052505
+97571,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,5,False,47.4088511356868,8.573589750797519
+97723,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,3,False,34.072475943355016,-118.30106328368481
+98860,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,6,False,47.33824940658649,8.4735551932555
+98923,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,5,True,52.56420984450451,13.414546755894179
+99669,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,3,False,35.66432122481398,139.66749680904672
+99871,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,3,False,40.96176094017546,29.25155409487664
+100228,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,2,False,38.708795237021235,-9.150433736207784
+101287,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,6,False,41.40932111752607,27.97243215741605
+101733,2,0,,False,False,,False,,,False,,,,,,amsterdam,océanique,6,False,52.891723297226065,4.7391887146652865
+101948,3,0,,False,False,,False,,,False,,,False,,,capetown,méditerranéen,9,False,-34.34737375911252,18.834233491327204
+101967,2,1,DW,True,False,2019.0,True,2019.0,17.6,False,,,,,,qingdao,continental,4,False,36.28201910758416,119.98597319807128
+102126,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,8,False,49.23028879730273,-122.84652207380674
+102480,2,0,,False,False,,False,,,False,,,,,,melbourne,océanique,8,False,-38.00865672502858,145.21987885961707
+102644,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,6,False,40.1035670248215,-3.8053360877455242
+102901,3,0,,False,False,,False,,,False,,,False,,,islamabad,subtropical humide,3,False,33.55138626552736,73.1104254154468
+103268,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,4,False,-23.624092174044645,-46.73274509281464
+103600,3,0,,False,False,,False,,,False,,,False,,,islamabad,subtropical humide,3,False,33.7171284926366,73.040978373081
+103804,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,2,False,47.38353441953279,8.541997294249311
+105060,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,2,False,41.84346854381607,12.597111969249685
+105150,2,1,DW,True,False,2021.0,True,2021.0,15.0,False,,,,,,istanbul,méditerranéen,9,False,40.97785979461054,28.613853299836727
+105304,2,2,DW+Esri,True,True,2018.0,True,2018.0,30.6,True,2018.0,8.9,,,,berlin,océanique,6,False,52.48500824142457,13.623581126271924
+106083,2,0,,False,False,,False,,,False,,,,,,washingtondc,subtropical humide,9,False,38.63639826693051,-77.01895327656909
+106334,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,8,False,34.966942406575384,135.75000130672083
+106672,3,0,,False,False,,False,,,False,,,False,,,islamabad,subtropical humide,3,False,33.5779533321916,73.13785722989377
+106829,2,0,,False,False,,False,,,False,,,,,,paris,océanique,2,False,48.87457156381972,2.3520010465094034
+107230,2,0,,False,False,,False,,,False,,,,,,nanjing,subtropical humide,4,False,32.00170616802251,118.73376247498804
+107989,3,1,Esri,True,False,2022.0,False,,,True,2022.0,100.0,False,,,orangitown,aride,7,False,24.935752364438805,66.97607191878883
+108198,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,3,False,-22.93816972086706,-43.671035766450245
+108833,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,4,False,41.103576380253145,28.763400467361283
+108942,2,0,,False,False,,False,,,False,,,,,,dongying,continental,6,False,37.807979996305306,118.46227915184308
+109028,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,6,False,38.61062658297719,-9.091651182171464
+109686,2,0,,False,False,,False,,,False,,,,,,dongying,continental,5,False,37.45698426387226,118.63065803656848
+109988,2,0,,False,False,,False,,,False,,,,,,beijing,continental,8,False,39.75347050752116,116.27839003805435
+110359,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,8,False,40.455752499297716,-3.4993493403080347
+110481,2,0,,False,False,,False,,,False,,,,,,changsha,subtropical humide,8,False,28.23313226493999,113.13090218340686
+110648,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,8,False,33.85872445717569,-118.30321700507456
+110793,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,8,False,22.642629053810975,113.81910945360438
+113986,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,9,False,30.936994572598852,121.82333645676248
+114084,2,0,,False,False,,False,,,False,,,,,,beijing,continental,1,False,39.848961793714864,116.4387033033054
+114432,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,2,False,38.777334595996564,-9.104527841112853
+114844,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,3,False,35.6822885815818,139.83516375830237
+116291,2,1,DW,True,False,2025.0,True,2025.0,9.4,False,,,,,,lisbon,méditerranéen,9,False,38.5709536598411,-9.114559630953506
+117118,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,6,False,-23.48587580205097,-46.81708576511212
+117390,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,8,False,36.26300294705086,120.32277934113347
+117686,2,0,,False,False,,False,,,False,,,,,,nanjing,subtropical humide,8,False,32.3194133993009,118.78334019055681
+117715,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.54603157841815,121.10786495450144
+117985,3,1,DW,True,False,2019.0,True,2019.0,19.8,False,,,False,,,cairo,aride,8,False,30.068345019712627,31.311963793088758
+118977,3,0,,False,False,,False,,,False,,,False,,,capetown,méditerranéen,6,False,-33.872059627712055,18.583655943513723
+119326,2,0,,False,False,,False,,,False,,,,,,washingtondc,subtropical humide,8,False,38.91503684933393,-76.89880841891137
+119362,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,8,False,34.306923497958465,-118.46223612403881
+119759,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,5,False,47.4229647527871,8.503205754924112
+120039,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,9,False,35.10586019730377,135.8763579637912
+120136,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,1,False,36.06673145922057,120.37274433279295
+120354,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,4,True,47.393813214689885,8.426622862356163
+120609,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,3,False,35.7121319381083,139.67001763152416
+120627,2,0,,False,False,,False,,,False,,,,,,beijing,continental,5,False,39.93047771265498,116.9155298809599
+120976,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,3,False,35.05171248828471,135.7485824426269
+121615,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,2,False,38.73313566513586,-9.143581568207512
+123409,2,0,,False,False,,False,,,False,,,,,,washingtondc,subtropical humide,3,False,38.905453421466525,-76.98734707675487
+124024,2,0,,False,False,,False,,,False,,,,,,melbourne,océanique,3,False,-38.08257634289823,145.4780422414794
+124275,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,4,False,36.06421326712322,120.42278191483383
+124474,2,0,,False,False,,False,,,False,,,,,,wuhan,subtropical humide,10,False,30.645884126499162,114.53612668598775
+124585,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,2,False,40.98088586176663,28.71614878075105
+124635,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,3,False,-23.629415743565115,-46.57207689106751
+124766,2,0,,False,False,,False,,,False,,,,,,nanjing,subtropical humide,2,False,32.02886602975669,118.79144995078389
+124807,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,8,False,33.99729295229091,-118.15374672078329
+125250,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,3,False,-23.689330089870058,-46.44727605304665
+125602,2,0,,False,False,,False,,,False,,,,,,paris,océanique,5,False,48.8999744356267,2.2397855691773767
+125751,3,0,,False,False,,False,,,False,,,False,,,orangitown,aride,7,False,24.949451608960736,66.98773016661951
+126016,2,1,Esri,True,False,2018.0,False,,,True,2018.0,22.7,,,,melbourne,océanique,9,False,-37.55398023404706,144.62967657548856
+127427,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,6,False,40.511023090550204,-3.620154797727342
+127602,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,3,False,36.424226482397245,120.39977514844179
+128018,2,0,,False,False,,False,,,False,,,,,,newyork,subtropical humide,10,False,40.63614551578139,-74.22787906796982
+128040,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,10,False,31.349275868271,121.5554295289969
+128097,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,6,False,40.51372563270272,-3.620179696393508
+128144,2,2,DW+Esri,True,True,2018.0,True,2018.0,80.8,True,2018.0,45.7,,,,changsha,subtropical humide,8,False,28.23467042941085,112.83849787572916
+128320,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,5,False,52.551942037132285,13.438589111281654
+128972,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,3,False,49.15463761529804,-122.78915521923959
+128987,2,0,,False,False,,False,,,False,,,,,,beijing,continental,2,False,40.21544951990424,116.24413308606988
+129222,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,4,False,22.566629085951362,113.8548654587617
+129719,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,5,False,38.628585395740366,-9.153712572793902
+129924,3,0,,False,False,,False,,,False,,,False,,,cairo,aride,10,False,30.03677855356788,31.177693191645417
+130548,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,5,False,47.382697045973465,8.557902622414819
+131580,2,0,,False,False,,False,,,False,,,,,,wuhan,subtropical humide,4,False,30.889297351678657,114.36733439870508
+131994,3,0,,False,False,,False,,,False,,,False,,,cairo,aride,2,False,29.966227053543776,31.10126687492687
+132044,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,10,False,34.83357886712117,135.56615273937294
+132433,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,4,False,31.327077016187857,121.5872970861415
+133342,2,1,Esri,True,False,2020.0,False,,,True,2020.0,9.5,,,,amsterdam,océanique,8,False,52.24112626994847,4.775152635577563
+133650,2,1,DW,True,False,2019.0,True,2019.0,36.8,False,,,,,,kyoto,subtropical humide,10,False,34.79828135684133,135.59324069720986
+133870,2,0,,False,False,,False,,,False,,,,,,dongying,continental,3,False,37.526964389744506,118.44772168703135
+134158,2,0,,False,False,,False,,,False,,,,,,paris,océanique,6,False,48.69010476712024,2.3435011387646263
+134513,2,0,,False,False,,False,,,False,,,,,,newyork,subtropical humide,3,False,40.65397630458804,-74.20046782288108
+134897,2,0,,False,False,,False,,,False,,,,,,nanjing,subtropical humide,10,False,32.16484851961917,118.92877231988341
+134984,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,3,False,35.74393523027363,139.69271222590797
+135005,2,0,,False,False,,False,,,False,,,,,,beijing,continental,1,False,39.84804381348321,116.43520403182738
+135117,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,2,False,45.47683566751802,9.22077127215166
+135152,2,1,DW,True,False,2019.0,True,2019.0,17.7,False,,,,,,changsha,subtropical humide,4,False,28.25625202037358,112.97339847199495
+135841,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,4,True,34.04018588636174,-118.44680945259374
+135849,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,5,False,41.91310145266693,12.567974777561817
+136791,2,0,,False,False,,False,,,False,,,,,,hongkong,subtropical humide,5,False,22.220615191160867,114.21053138000217
+136867,2,0,,False,False,,False,,,False,,,,,,washingtondc,subtropical humide,6,False,38.809087597996744,-76.98466580310165
+137214,2,0,,False,False,,False,,,False,,,,,,dongying,continental,2,True,37.52352526314602,118.50649872261516
+137268,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,5,False,50.9609495290819,6.9357055582518035
+137279,2,0,,False,False,,False,,,False,,,,,,london,océanique,8,False,51.54005985308008,-0.3614008223562759
+137311,3,2,DW+Esri,True,True,2020.0,True,2020.0,33.6,True,2024.0,9.4,False,,,cairo,aride,2,False,29.914242400460545,31.06289957413655
+137589,3,0,,False,False,,False,,,False,,,False,,,islamabad,subtropical humide,8,False,33.65947244021864,73.04444315285691
+137670,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,3,False,36.2427063612181,120.26228021878991
+137922,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,2,False,41.92112839373392,12.480847768737659
+137956,2,0,,False,False,,False,,,False,,,,,,dongying,continental,4,False,37.45873178051502,118.69853207347053
+138410,2,0,,False,False,,False,,,False,,,,,,amsterdam,océanique,2,True,52.37619238574003,4.87900064577358
+138718,2,0,,False,False,,False,,,False,,,,,,london,océanique,6,False,51.62639955050475,0.3388778228858891
+139214,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,5,False,41.93947787139912,12.58024056105557
+139500,2,0,,False,False,,False,,,False,,,,,,melbourne,océanique,6,False,-38.02736548698913,144.04608203739258
+139840,3,0,,False,False,,False,,,False,,,False,,,cairo,aride,3,True,29.972344880764208,31.21617693709671
+139887,2,0,,False,False,,False,,,False,,,,,,beijing,continental,2,False,39.86232508367915,116.40819633403105
+139912,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,3,False,36.13911067489478,120.4692237843575
+140155,2,0,,False,False,,False,,,False,,,,,,nanjing,subtropical humide,4,False,32.00257898552701,118.73589593884384
+141297,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,10,False,31.360039513911886,121.47221219801565
+141750,2,0,,False,False,,False,,,False,,,,,,wuhan,subtropical humide,10,False,30.619165259990876,114.45697177865735
+142164,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.541528248974565,121.10975885845228
+142599,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,2,False,22.528933140038042,113.91206288368224
+142657,3,0,,False,False,,False,,,False,,,False,,,islamabad,subtropical humide,9,False,33.68563437700431,72.82920278342574
+142733,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,2,False,52.50983144331717,13.382612016477633
+142970,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,5,False,22.533946378704986,114.08391212899957
+143458,2,0,,False,False,,False,,,False,,,,,,london,océanique,8,False,51.76802448730274,0.05513180131511245
+144132,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,5,False,41.948383296386076,12.450821437989823
+144596,2,0,,False,False,,False,,,False,,,,,,changsha,subtropical humide,9,False,28.310336083109547,112.91423552810377
+144669,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,10,True,36.05802287628928,120.18766998558235
+144751,2,2,DW+Esri,True,True,2018.0,True,2020.0,18.3,True,2018.0,10.8,,,,berlin,océanique,8,False,52.288315246777344,13.007996080768406
+145043,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,6,False,36.05436282891786,120.34318751908171
+145400,2,0,,False,False,,False,,,False,,,,,,changsha,subtropical humide,8,False,28.36247553668133,112.92843293554613
+146226,3,0,,False,False,,False,,,False,,,False,,,islamabad,subtropical humide,3,False,33.72544589155158,73.05373927624005
+146251,3,0,,False,False,,False,,,False,,,False,,,islamabad,subtropical humide,3,False,33.7108186566655,73.04112171409702
+146755,3,0,,False,False,,False,,,False,,,False,,,islamabad,subtropical humide,8,False,33.65573002550278,73.0359015534059
+149283,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,2,False,47.38354497522589,8.544646924753312
+149300,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,10,True,41.85190510051286,12.326976504732045
+149309,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,8,False,45.394858907534946,9.252391721604678
+149441,3,0,,False,False,,False,,,False,,,False,,,islamabad,subtropical humide,9,False,33.65594353702319,72.88493919593674
+149639,2,0,,False,False,,False,,,False,,,,,,washingtondc,subtropical humide,6,False,39.01052702462779,-77.1588944324818
+149819,3,0,,False,False,,False,,,False,,,False,,,capetown,méditerranéen,8,False,-33.93396749814787,18.61435770521934
+150335,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,2,False,38.71688886466005,-9.163103709634935
+150761,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,10,True,40.977513110016254,28.700610058002948
+150845,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.518489166606871,121.05522237232327
+151746,2,0,,False,False,,False,,,False,,,,,,beijing,continental,6,False,40.34723506063844,115.93298814395042
+151848,2,1,DW,True,False,2022.0,True,2022.0,26.0,False,,,,,,newyork,subtropical humide,9,False,40.7448175594776,-74.49312964043362
+151902,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,3,False,49.10215777652378,-122.6605976259312
+151946,2,0,,False,False,,False,,,False,,,,,,paris,océanique,5,False,48.81021726633832,2.2711084023788084
+152009,2,0,,False,False,,False,,,False,,,,,,changsha,subtropical humide,4,False,28.22520595635656,112.8709401285408
+152373,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,2,False,45.47055184496777,9.211791610842761
+152615,2,0,,False,False,,False,,,False,,,,,,changsha,subtropical humide,8,False,28.15741332206596,113.00620110570897
+153148,2,0,,False,False,,False,,,False,,,,,,beijing,continental,1,True,39.86058807176911,116.42107166243811
+153494,3,1,Esri,True,False,2022.0,False,,,True,2022.0,22.9,False,,,islamabad,subtropical humide,9,False,33.769145635522335,73.39611181303742
+153645,3,1,Esri,True,False,2019.0,False,,,True,2019.0,100.0,False,,,orangitown,aride,7,False,24.927736727418594,66.98412292273258
+154465,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,10,False,-22.983533017896914,-43.492083599229154
+154641,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,5,False,31.028684666365592,121.69439247141986
+154870,2,1,DW,True,False,2022.0,True,2022.0,13.9,False,,,,,,shenzhen,subtropical humide,8,False,22.66403560476084,114.04129629950165
+155088,3,0,,False,False,,False,,,False,,,False,,,orangitown,aride,7,False,24.927950121494113,66.99995966449507
+155473,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,3,False,31.355042741314154,121.85916246069968
+155523,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,5,False,52.39061574368754,13.104800907602714
+156209,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,10,False,34.01097492521347,-118.2308186053931
+156566,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,5,False,40.3975900069177,-3.604972400420657
+157108,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,8,False,-23.53898173194934,-46.753174878386254
+157188,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,3,False,49.217771544054855,-123.07725685509244
+157416,2,0,,False,False,,False,,,False,,,,,,nanjing,subtropical humide,8,False,31.952247886846084,118.78784506356718
+158004,2,0,,False,False,,False,,,False,,,,,,melbourne,océanique,9,False,-37.560533665589944,144.64192101176346
+158237,2,0,,False,False,,False,,,False,,,,,,washingtondc,subtropical humide,2,False,38.910963325258756,-77.03363072810433
+159034,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,5,False,47.407036703444184,8.569628046044787
+159796,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,1,True,-23.000614815329023,-43.39238902794103
+159873,3,0,,False,False,,False,,,False,,,False,,,cairo,aride,7,True,30.1477790501129,31.31476521532437
+159914,2,0,,False,False,,False,,,False,,,,,,melbourne,océanique,8,True,-37.689393038538526,145.03474912062438
+160049,2,1,Esri,True,False,2018.0,False,,,True,2018.0,21.0,,,,melbourne,océanique,9,False,-38.25000740666526,145.151155107991
+161147,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,2,False,36.13902510283584,120.3814458809533
+161424,3,1,Esri,True,False,2018.0,False,,,True,2018.0,92.9,False,,,orangitown,aride,7,False,24.924099712359094,66.98220212983537
+161508,2,0,,False,False,,False,,,False,,,,,,paris,océanique,5,False,48.86448680480439,2.493936069872223
+161611,2,0,,False,False,,False,,,False,,,,,,hongkong,subtropical humide,1,False,22.313513424756966,114.25823585247961
+161981,2,2,DW+Esri,True,True,2022.0,True,2022.0,22.3,True,2022.0,16.6,,,,newyork,subtropical humide,9,False,41.088557013504705,-73.65945061051468
+162032,2,0,,False,False,,False,,,False,,,,,,washingtondc,subtropical humide,1,False,38.8593077415657,-77.0505965673902
+162059,3,1,Esri,True,False,2019.0,False,,,True,2019.0,70.6,False,,,cairo,aride,8,True,30.126443380475422,31.412693993220632
+162455,2,0,,False,False,,False,,,False,,,,,,nanjing,subtropical humide,2,False,32.02536356222474,118.78397039799142
+162542,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,6,False,38.70527539254851,-9.462099264945003
+162722,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,8,False,22.71302225261,114.0548360159931
+162735,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,8,False,22.664505994165587,113.92264839839211
+162915,2,1,DW,True,False,2018.0,True,2018.0,10.5,False,,,,,,qingdao,continental,8,False,35.91623196622851,120.09963497986314
+163076,2,0,,False,False,,False,,,False,,,,,,newyork,subtropical humide,8,False,40.78088937826994,-74.06621640497235
+163476,2,0,,False,False,,False,,,False,,,,,,dongying,continental,5,False,37.482789557017405,118.52038308190843
+163890,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,8,False,40.44853016203832,-3.5028336547510515
+164728,2,0,,False,False,,False,,,False,,,,,,london,océanique,5,False,51.53606461266381,-0.08129777193073882
+165259,3,1,DW,True,False,2018.0,True,2018.0,12.4,False,,,False,,,riodejaneiro,tropical,10,False,-22.90622154644599,-43.740568017015235
+166518,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,3,False,49.18072396459955,-122.78904442298422
+166724,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,6,False,40.45326587176284,-3.63849286836469
+166767,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,1,False,35.62348938043435,139.726698350952
+167356,3,1,Esri,True,False,2019.0,False,,,True,2019.0,99.5,False,,,orangitown,aride,7,False,24.92679397399631,66.98116825891411
+167496,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,5,False,52.405783579968286,13.042402635056877
+167507,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,2,False,45.49604902925552,9.428187111516575
+167547,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,8,False,35.99860095444637,120.15207360147738
+167873,2,0,,False,False,,False,,,False,,,,,,washingtondc,subtropical humide,3,False,38.88988697039619,-76.77938640998218
+168340,2,0,,False,False,,False,,,False,,,,,,changsha,subtropical humide,8,False,28.222429526769634,112.87598599456483
+168868,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,8,False,45.45792331543751,9.225813530638366
+169366,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.542409430183511,121.10696802671785
+169556,2,0,,False,False,,False,,,False,,,,,,newyork,subtropical humide,5,False,40.66485377010239,-73.98029179080082
+170141,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.542424422214987,121.10882345552555
+170592,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,2,False,41.91604451526312,12.454521107355191
+170693,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,5,False,41.9419467185341,12.527071828184436
+170785,3,2,DW+Esri,True,True,2018.0,True,2023.0,31.8,True,2018.0,71.5,False,,,cairo,aride,2,False,30.000220734446042,31.144155080985758
+170918,2,1,DW,True,False,2025.0,True,2025.0,9.0,False,,,,,,shenzhen,subtropical humide,10,False,22.63186304407385,113.82227384924262
+170998,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.547831402402862,121.10692182139151
+171721,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,1,False,22.540892401704806,114.11874528765777
+171988,2,0,,False,False,,False,,,False,,,,,,beijing,continental,6,False,39.87993690893077,116.83606817636164
+172174,3,0,,False,False,,False,,,False,,,False,,,capetown,méditerranéen,6,False,-34.05616594705064,18.835171479059248
+172242,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,8,False,45.51344776535256,9.339980005671716
+173167,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,10,False,31.345584888618305,121.54812791392773
+173261,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,2,False,41.0916455099963,28.997629755653158
+173323,2,2,DW+Esri,True,True,2018.0,True,2018.0,51.2,True,2018.0,83.6,,,,amsterdam,océanique,9,False,52.234948440803834,5.146900671904561
+173392,2,0,,False,False,,False,,,False,,,,,,wuhan,subtropical humide,4,False,30.489052683693266,114.39926348404437
+173879,2,1,DW,True,False,2023.0,True,2023.0,11.6,False,,,,,,dongying,continental,6,False,37.714172927228724,118.7338441305878
+174218,2,0,,False,False,,False,,,False,,,,,,amsterdam,océanique,6,False,52.39319022405147,4.939983273281099
+174226,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,3,False,33.8873675181706,-118.23660965181578
+174761,2,2,DW+Esri,True,True,2020.0,True,2021.0,24.0,True,2020.0,32.4,,,,dongying,continental,8,False,37.82266607432412,118.5125599701519
+174988,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,3,False,49.25192927348192,-123.10754117762166
+175789,2,0,,False,False,,False,,,False,,,,,,hongkong,subtropical humide,10,False,22.333642621828588,114.10641182677536
+175812,2,2,DW+Esri,True,True,2019.0,True,2019.0,12.9,True,2019.0,16.4,,,,lisbon,méditerranéen,10,False,38.59071966020212,-9.165114379855591
+176249,2,0,,False,False,,False,,,False,,,,,,wuhan,subtropical humide,6,False,30.51993079874944,114.10143136801626
+176979,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,10,False,31.344647190724462,121.54498890996916
+177095,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,8,False,31.17260167458811,121.1447402638779
+177226,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,8,False,49.18403043388715,-122.66552707350769
+177351,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,2,False,45.47504763021296,9.214367262102042
+177617,2,0,,False,False,,False,,,False,,,,,,hongkong,subtropical humide,4,False,22.38021944372817,113.98129014165183
+177648,2,0,,False,False,,False,,,False,,,,,,hongkong,subtropical humide,3,False,22.444013361102748,114.09236195453889
+177952,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,8,False,35.62362949895892,139.82938978742433
+178586,2,0,,False,False,,False,,,False,,,,,,beijing,continental,8,False,40.094049700904606,116.68187658659645
+179007,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,3,False,34.870227899974196,135.7863217739187
+179085,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,4,True,22.56240354772353,113.86953603036217
+179282,2,1,DW,True,False,2018.0,True,2018.0,22.7,False,,,,,,dongying,continental,4,True,37.44852041686293,118.52195005188075
+179475,3,1,Esri,True,False,2019.0,False,,,True,2019.0,100.0,False,,,orangitown,aride,7,False,24.928652670799444,66.98509803682339
+179573,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.696828073486417,121.09264666427968
+180094,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,5,False,52.47135192710137,13.33101984018959
+180683,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,3,False,35.665222625089925,139.6674818286153
+181116,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,3,False,49.26438556773775,-123.20790559507321
+181388,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,3,False,49.22046225317917,-123.08824717056935
+181483,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,5,False,41.78067385864249,12.441837102589613
+182456,2,0,,False,False,,False,,,False,,,,,,washingtondc,subtropical humide,2,False,38.91098340554566,-77.03247805553217
+182562,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,8,False,34.00555961491055,-118.13761574162224
+182581,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,6,False,-23.469058548764526,-46.86481921228392
+182916,2,0,,False,False,,False,,,False,,,,,,hongkong,subtropical humide,1,False,22.307202136786017,114.16692729151947
+183498,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,8,False,35.99629792428661,120.13108440602306
+183607,3,1,DW,True,False,2023.0,True,2023.0,26.1,False,,,False,,,cairo,aride,2,False,30.175517491164065,31.442023446122704
+183629,2,0,,False,False,,False,,,False,,,,,,wuhan,subtropical humide,2,False,30.36154918981765,114.30854158724891
+183730,2,0,,False,False,,False,,,False,,,,,,beijing,continental,1,False,39.86147733409704,116.4187259030238
+183747,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,2,False,40.76609957158487,29.795814349147463
+183882,2,1,DW,True,False,2022.0,True,2022.0,15.3,False,,,,,,dongying,continental,8,True,37.41869616706832,118.72474699665995
+184174,3,1,DW,True,False,2018.0,True,2018.0,46.8,False,,,False,,,riodejaneiro,tropical,10,False,-22.91433429275942,-43.738543053046925
+184397,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,5,False,50.922953044617756,6.923158599215111
+184479,2,1,DW,True,False,2018.0,True,2018.0,28.8,False,,,,,,nanjing,subtropical humide,4,False,32.01772334154581,119.10564746814542
+184509,2,1,DW,True,False,2018.0,True,2018.0,51.9,False,,,,,,changsha,subtropical humide,4,False,28.2382088256125,112.97306622609037
+184589,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,2,False,40.463728122647225,-3.6987473377350555
+184632,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,10,False,50.836480654959445,6.966769404062366
+184771,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,3,False,35.73220503365009,139.69179826502238
+184802,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,8,False,34.21786802046666,-118.36516977596277
+184974,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,3,False,33.94690705262319,-118.0394443293927
+185291,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,5,False,47.38629108396503,8.556547642338943
+185358,2,0,,False,False,,False,,,False,,,,,,nanjing,subtropical humide,8,False,32.001563234150275,119.0460067782207
+185524,2,0,,False,False,,False,,,False,,,,,,melbourne,océanique,9,False,-38.02691105874133,145.17614501104194
+185692,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,8,False,49.18675640770678,-122.67511504593703
+185859,2,0,,False,False,,False,,,False,,,,,,beijing,continental,2,False,40.21089117670579,116.23595789932953
+185923,2,0,,False,False,,False,,,False,,,,,,amsterdam,océanique,2,False,52.3636351793184,4.932812852345906
+187038,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,6,False,40.74229280137346,29.955869623423876
+187116,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,2,False,45.47774069506244,9.218215873140654
+189416,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,1,True,49.272595636733875,-123.12958148701632
+189426,2,0,,False,False,,False,,,False,,,,,,hongkong,subtropical humide,1,False,22.301619228248335,114.17552947949052
+189629,2,0,,False,False,,False,,,False,,,,,,newyork,subtropical humide,3,False,40.805706253115545,-74.01726148483098
+190775,2,0,,False,False,,False,,,False,,,,,,amsterdam,océanique,8,False,52.266494453115605,4.821597997185479
+191138,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.5212000760515,121.05519868158164
+191178,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,3,False,38.77714352496304,-9.23576898884202
+191254,3,2,DW+OB,True,True,2018.0,True,2018.0,58.2,False,,,True,2018.0,8.9,islamabad,subtropical humide,7,False,33.580011010024734,73.03761916431999
+191595,2,2,DW+Esri,True,True,2018.0,True,2018.0,72.8,True,2018.0,100.0,,,,amsterdam,océanique,9,False,52.23933391613068,5.152971309214249
+192503,3,0,,False,False,,False,,,False,,,False,,,cairo,aride,6,True,30.013382431349648,31.117992689545105
+192775,3,1,DW,True,False,2023.0,True,2023.0,22.1,False,,,False,,,cairo,aride,2,True,29.978380476600076,31.262705265562772
+193109,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,10,False,36.0562520098793,120.22769011522479
+193188,2,0,,False,False,,False,,,False,,,,,,dongying,continental,5,False,37.45146877833057,118.63845174180236
+193258,3,0,,False,False,,False,,,False,,,False,,,capetown,méditerranéen,8,False,-33.82151550165954,18.53538859044786
+193299,2,0,,False,False,,False,,,False,,,,,,changsha,subtropical humide,5,True,28.237917563777188,112.93026372202524
+193337,2,0,,False,False,,False,,,False,,,,,,melbourne,océanique,6,False,-37.359036569085184,144.75323919511195
+194668,2,0,,False,False,,False,,,False,,,,,,london,océanique,5,False,51.5810935780322,0.025374572554808485
+195260,2,0,,False,False,,False,,,False,,,,,,washingtondc,subtropical humide,8,False,38.876702445479246,-77.23206631364764
+195419,2,0,,False,False,,False,,,False,,,,,,melbourne,océanique,6,False,-38.33046039829633,144.70639770138735
+195470,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,6,False,47.32925154967878,8.47364461036449
+195540,2,1,DW,True,False,2018.0,True,2018.0,22.3,False,,,,,,tokyo,subtropical humide,1,False,35.67705371846623,139.7623117228741
+195606,3,0,,False,False,,False,,,False,,,False,,,capetown,méditerranéen,9,False,-34.13472838303273,18.893890048738978
+195874,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,3,False,34.99069941800283,135.6976235639757
+196222,2,0,,False,False,,False,,,False,,,,,,melbourne,océanique,6,False,-38.33082720869477,144.97063996093135
+196309,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,3,False,-22.891780185968436,-43.43656326205607
+196501,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,1,False,35.01111058051911,135.75259625610732
+196624,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,5,False,50.87806764042747,7.0317734167134995
+196681,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,6,False,50.678403715259385,6.979272043753084
+196917,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,3,False,36.189752670903694,120.27190863780807
+197225,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,5,False,41.86525449302752,12.438466022305446
+197364,2,0,,False,False,,False,,,False,,,,,,london,océanique,6,False,51.1758108419045,0.3792253435752477
+197752,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,6,False,40.51005830074204,-3.63194921945223
+197885,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,6,False,50.954589110655704,6.881878343577858
+197992,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,3,False,33.95069490732737,-118.01784695547236
+198116,2,0,,False,False,,False,,,False,,,,,,london,océanique,6,False,51.63596009396079,-0.04470580649978545
+198245,2,0,,False,False,,False,,,False,,,,,,wuhan,subtropical humide,8,False,30.43745369776095,114.04261780179377
+198724,2,0,,False,False,,False,,,False,,,,,,beijing,continental,3,False,39.814726242144175,115.92724934517217
+199401,2,0,,False,False,,False,,,False,,,,,,hongkong,subtropical humide,1,False,22.326149251286903,114.21294305825175
+199409,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,8,False,34.23696578589585,-118.57720010824748
+199763,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,3,False,31.341265512261185,121.83199869436663
+200013,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,5,False,22.694727400592043,114.04160979515247
+200197,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,2,False,41.055531733112225,29.002486109719783
+200328,2,0,,False,False,,False,,,False,,,,,,newyork,subtropical humide,6,False,40.9055019213203,-73.80563099339511
+200500,2,0,,False,False,,False,,,False,,,,,,beijing,continental,5,False,40.06697866755541,116.43457268909027
+200933,2,0,,False,False,,False,,,False,,,,,,paris,océanique,2,False,48.858077424491526,2.300407181312103
+201415,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,5,False,40.36911053776159,-3.7024806398452834
+201761,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,6,False,52.543835903314054,13.127702312536279
+201808,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,8,False,22.663491692640353,113.91683667383575
+202293,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,4,False,50.89396364602464,7.068076486625343
+202437,2,0,,False,False,,False,,,False,,,,,,melbourne,océanique,6,False,-38.422465438628066,145.06085745708666
+202526,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,3,False,35.712107486541214,139.66780716241217
+202695,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,5,False,50.93636498928012,7.022195892288454
+202796,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,2,True,41.87602454934609,12.518771206929944
+202957,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,6,True,36.054755064267894,120.36093334492105
+203435,2,0,,False,False,,False,,,False,,,,,,washingtondc,subtropical humide,5,False,38.84591495841017,-76.99144996216214
+204100,3,1,DW,True,False,2019.0,True,2019.0,17.2,False,,,False,,,capetown,méditerranéen,9,False,-33.83339901017818,18.731680896426372
+204418,3,1,Esri,True,False,2018.0,False,,,True,2018.0,26.2,False,,,islamabad,subtropical humide,3,False,33.58069016377876,73.13995318049005
+204836,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,2,False,41.000050626131156,28.92827990115039
+204894,2,1,DW,True,False,2023.0,True,2023.0,18.2,False,,,,,,vancouver,océanique,6,False,49.04948732336381,-122.85118499618028
+205172,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,8,False,34.97056260324166,135.74784341124354
+205275,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,3,False,40.77616920219111,29.789127805388897
+205355,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,4,False,41.01457812316064,28.629020095202378
+205373,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,2,False,52.483425660977545,13.35854461628967
+205878,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,5,False,41.8216455544005,12.461877605261025
+205899,2,1,DW,True,False,2023.0,True,2023.0,11.6,False,,,,,,nanjing,subtropical humide,9,False,32.24031729997249,118.55786191025004
+205918,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,6,False,40.45323315235326,-3.644389235599824
+206642,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,8,True,38.756602393276474,-9.110252151146547
+206758,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,8,False,49.146658069554604,-122.86734890989119
+206900,2,0,,False,False,,False,,,False,,,,,,beijing,continental,4,False,40.39708839371515,116.83717738302603
+206904,2,0,,False,False,,False,,,False,,,,,,nanjing,subtropical humide,5,False,31.865035501975992,118.70160404479573
+207212,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,3,True,40.101645139018466,-4.045825159368049
+207222,2,0,,False,False,,False,,,False,,,,,,washingtondc,subtropical humide,6,False,38.83589012531461,-76.71467669716166
+207646,2,0,,False,False,,False,,,False,,,,,,amsterdam,océanique,8,False,52.229641454081126,4.761515421615491
+208181,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,2,False,-22.985918067241943,-43.20138807459215
+208766,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,2,False,45.475050024037046,9.213087865488776
+209748,2,0,,False,False,,False,,,False,,,,,,melbourne,océanique,3,False,-38.04939796369272,145.11632748413493
+209907,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,6,False,-23.57325199500332,-46.67525590393004
+210393,2,0,,False,False,,False,,,False,,,,,,dongying,continental,3,False,37.580782975520336,118.53936099879685
+211030,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,3,False,-23.67859857459608,-46.783465854372515
+211647,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,3,False,49.215952095252334,-123.1033436843894
+212200,2,0,,False,False,,False,,,False,,,,,,washingtondc,subtropical humide,10,False,38.8192232310408,-77.02410726934815
+213282,2,1,DW,True,False,2025.0,True,2025.0,8.1,False,,,,,,lisbon,méditerranéen,9,False,38.57726317637597,-9.11342160775471
+213290,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,5,False,38.75296004372445,-9.14477212538413
+213453,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,3,False,35.7421204141368,139.69163604461087
+214140,2,0,,False,False,,False,,,False,,,,,,nanjing,subtropical humide,10,False,32.16876066511458,118.90870738831286
+214254,2,1,DW,True,False,2018.0,True,2018.0,22.6,False,,,,,,wuhan,subtropical humide,10,False,30.388665835334013,114.86372675274008
+214540,3,0,,False,False,,False,,,False,,,False,,,orangitown,aride,7,False,24.949438229116222,66.98674020059887
+214697,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,3,False,35.637706126631066,139.8877196805562
+215084,2,0,,False,False,,False,,,False,,,,,,melbourne,océanique,8,False,-37.9404719567909,145.0679060610915
+215086,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,6,False,-22.977881781849206,-43.667721335256694
+215407,2,0,,False,False,,False,,,False,,,,,,hongkong,subtropical humide,8,False,22.282612899040764,114.26915389627612
+215583,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,1,False,-23.566155106132918,-46.66341024199751
+216066,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,3,False,-23.558865483731967,-46.49188647349266
+217609,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,4,False,31.15190138197111,121.5731180933915
+217627,3,0,,False,False,,False,,,False,,,False,,,orangitown,aride,7,False,24.948522287837438,66.98576492139394
+217775,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,8,False,35.6597414675017,139.83438659689054
+218055,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,3,False,34.94525469255391,135.7574695179844
+218438,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,4,False,33.91731265561466,-118.3884811372993
+218475,3,0,,False,False,,False,,,False,,,False,,,capetown,méditerranéen,6,False,-33.88419615103303,18.604934323052102
+218723,2,0,,False,False,,False,,,False,,,,,,paris,océanique,1,True,48.889207348215365,2.2440413779719828
+218739,2,0,,False,False,,False,,,False,,,,,,amsterdam,océanique,2,False,52.383474085565425,4.873432109294622
+219269,2,1,DW,True,False,2019.0,True,2019.0,10.6,False,,,,,,washingtondc,subtropical humide,9,False,38.65717220567482,-77.0160890680605
+219609,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,6,False,50.95823527509121,6.884560590248183
+220049,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,1,True,41.11386161230042,29.014977206230576
+220078,2,1,DW,True,False,2021.0,True,2021.0,28.2,False,,,,,,wuhan,subtropical humide,10,False,30.606859257481265,114.44506859244285
+220248,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,4,False,52.55356454740936,13.566860463357632
+220744,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,2,False,41.85275898153584,12.567854166458645
+221324,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,3,False,35.0193330491173,135.73513404641707
+221329,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,3,False,49.28434942136925,-123.05398516412818
+222665,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,6,False,52.40765149236281,13.217278838873197
+222745,2,0,,False,False,,False,,,False,,,,,,newyork,subtropical humide,6,False,40.4137181683745,-74.11492094411973
+222778,2,0,,False,False,,False,,,False,,,,,,newyork,subtropical humide,5,False,40.687106885819986,-73.95036688025222
+223134,2,0,,False,False,,False,,,False,,,,,,changsha,subtropical humide,4,False,28.13447884407051,112.90600998006134
+223271,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,6,False,41.079528224140674,28.622290275140045
+223637,2,0,,False,False,,False,,,False,,,,,,amsterdam,océanique,8,False,52.24215668492932,4.766405306887278
+223756,2,0,,False,False,,False,,,False,,,,,,melbourne,océanique,9,False,-37.5550622515752,144.63869772829784
+223887,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,8,False,45.39666196622292,9.251122112611931
+224247,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,2,False,41.02915168030321,28.85657115386723
+224544,2,0,,False,False,,False,,,False,,,,,,paris,océanique,6,False,48.685683621832865,2.3571453686658566
+225175,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,5,False,41.92919790558062,12.398521724117971
+225299,2,2,DW+Esri,True,True,2020.0,True,2025.0,11.4,True,2020.0,16.0,,,,berlin,océanique,8,False,52.36489189172199,13.505412316928457
+225667,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,10,False,34.92280067956726,135.7430305831496
+225669,2,0,,False,False,,False,,,False,,,,,,beijing,continental,5,False,40.05910122412476,116.17316823322926
+226414,3,1,DW,True,False,2018.0,True,2018.0,76.2,False,,,False,,,islamabad,subtropical humide,7,True,33.59506049202759,73.02003787788647
+226458,2,0,,False,False,,False,,,False,,,,,,wuhan,subtropical humide,6,True,30.451894037368945,114.3719542685411
+226664,3,0,,False,False,,False,,,False,,,False,,,capetown,méditerranéen,3,False,-34.02142009799811,18.47873286788642
+226707,2,1,DW,True,False,2018.0,True,2018.0,14.9,False,,,,,,kyoto,subtropical humide,8,False,34.9302233411057,135.70806034096242
+227696,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,2,False,41.896639228446595,12.43238988341554
+228176,2,0,,False,False,,False,,,False,,,,,,changsha,subtropical humide,2,False,28.25712473036101,112.97545285945071
+228573,2,1,DW,True,False,2018.0,True,2018.0,18.8,False,,,,,,tokyo,subtropical humide,1,False,35.623512700431206,139.72890643016916
+230536,3,0,,False,False,,False,,,False,,,False,,,orangitown,aride,7,False,24.949464982233806,66.98872013335081
+230589,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,2,False,45.48675145864666,9.213131979476179
+230591,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,4,False,31.15816894966546,121.56882786948219
+230706,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,5,False,47.40347686559611,8.580259921781964
+230999,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,5,True,40.4099380945856,-3.7971909746151926
+231051,2,0,,False,False,,False,,,False,,,,,,amsterdam,océanique,8,False,52.291506311076766,4.5836077348501725
+231510,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,2,False,34.10101503320967,-118.33076905612211
+232044,2,1,DW,True,False,2025.0,True,2025.0,8.2,False,,,,,,hongkong,subtropical humide,1,False,22.31039202877686,114.18833608471014
+232759,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,5,False,38.782325135022354,-9.329043131225648
+233291,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,1,False,34.06652247916729,-118.43100333157967
+233561,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,6,False,-22.824992568558812,-43.63803504007735
+233609,2,1,DW,True,False,2021.0,True,2021.0,17.6,False,,,,,,melbourne,océanique,9,False,-38.3666934766278,144.2543395193258
+233662,2,0,,False,False,,False,,,False,,,,,,washingtondc,subtropical humide,8,False,38.88054163180977,-76.85869532037906
+233812,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,2,False,40.43227622545811,-3.6854530314896925
+233851,3,0,,False,False,,False,,,False,,,False,,,islamabad,subtropical humide,6,False,33.51368498091143,73.24473799548295
+234186,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,3,False,34.99216199504754,135.75461422856372
+234364,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,10,False,51.01848642225099,6.985908009531282
+234843,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,9,False,34.905454772182914,136.0208944284368
+234925,2,0,,False,False,,False,,,False,,,,,,dongying,continental,6,False,37.71291928133953,118.75763824164822
+235022,2,0,,False,False,,False,,,False,,,,,,beijing,continental,6,False,40.10729382060732,116.38965207092788
+235538,2,0,,False,False,,False,,,False,,,,,,paris,océanique,6,False,49.018556036575674,1.7141395333889091
+235854,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,8,False,31.354151443037495,121.2915002515265
+235937,2,0,,False,False,,False,,,False,,,,,,hongkong,subtropical humide,1,False,22.288246214210155,114.21304490083541
+235940,3,1,DW,True,False,2021.0,True,2021.0,24.3,False,,,False,,,cairo,aride,5,False,29.837237924375064,31.373820178905525
+235986,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,5,False,22.656475893915623,114.02298259009713
+236458,2,2,DW+Esri,True,True,2019.0,True,2025.0,8.6,True,2019.0,9.9,,,,qingdao,continental,3,False,36.23725227509439,120.26024555068442
+236528,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,True,14.537002441518728,121.10886959654299
+236668,2,0,,False,False,,False,,,False,,,,,,paris,océanique,6,False,48.86965816971431,2.4447926340436914
+236869,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,5,False,40.44940627937172,-3.6832685135196246
+237265,2,0,,False,False,,False,,,False,,,,,,melbourne,océanique,3,False,-37.86100597373155,144.70739122811253
+237586,2,1,DW,True,False,2022.0,True,2022.0,13.8,False,,,,,,wuhan,subtropical humide,8,False,30.494227156619917,114.15788507348381
+237901,3,0,,False,False,,False,,,False,,,False,,,orangitown,aride,7,False,24.928799493577912,66.99598586428787
+237975,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,10,False,50.838302802582916,6.96811056136548
+238641,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,8,False,52.45459125658763,13.419959176293148
+239559,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,8,False,47.398479225471995,8.461028403510383
+239884,2,0,,False,False,,False,,,False,,,,,,london,océanique,2,False,51.54079518738265,0.03233205185772596
+239900,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,3,False,-23.535977920275993,-46.5239504883716
+240057,2,1,DW,True,False,2018.0,True,2018.0,14.0,False,,,,,,beijing,continental,4,False,40.384560680472674,115.97598966545372
+240407,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,2,False,40.77388119827344,29.80917344669852
+240537,2,0,,False,False,,False,,,False,,,,,,wuhan,subtropical humide,10,False,30.62470811800192,114.45195644496647
+241018,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.517608588678053,121.05801301698455
+241281,3,0,,False,False,,False,,,False,,,False,,,orangitown,aride,7,False,24.97932949127521,66.99417704996867
+241329,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,3,False,31.341284627707438,121.83410076707328
+241428,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,9,True,34.24392446828966,-118.29066547048009
+241660,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,8,False,-23.536394173069947,-46.742367317339145
+242075,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,3,False,34.82130463102302,135.67432287525983
+242809,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.693121640811814,121.08153800228209
+243107,2,0,,False,False,,False,,,False,,,,,,paris,océanique,2,False,48.89597137781732,2.3189796804686695
+243822,2,0,,False,False,,False,,,False,,,,,,london,océanique,6,False,51.63143323541253,-0.045847731765436404
+244190,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,3,False,49.0927359681341,-123.07706264728401
+244877,3,0,,False,False,,False,,,False,,,False,,,orangitown,aride,7,False,24.95765477798456,66.99353828966596
+244974,2,0,,False,False,,False,,,False,,,,,,beijing,continental,3,False,39.897321685632335,116.38099113953433
+245395,2,0,,False,False,,False,,,False,,,,,,washingtondc,subtropical humide,9,False,38.63831827411731,-77.01211400266025
+245689,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.54782389796559,121.10599408517287
+245800,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,8,False,35.625186841397,139.8989358056894
+245961,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.545986524586183,121.10229858719936
+246403,2,0,,False,False,,False,,,False,,,,,,dongying,continental,10,False,37.56644016988975,118.53340449403551
+246908,2,0,,False,False,,False,,,False,,,,,,paris,océanique,2,False,48.911792285132854,2.258713491951592
+246974,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,8,False,-23.57770894070564,-46.59497440291546
+247396,2,0,,False,False,,False,,,False,,,,,,london,océanique,6,False,51.57525733941512,-0.570439528064281
+248161,3,1,Esri,True,False,2019.0,False,,,True,2019.0,66.3,False,,,orangitown,aride,7,False,24.96468774478315,66.97955995041725
+248530,3,0,,False,False,,False,,,False,,,False,,,islamabad,subtropical humide,3,False,33.56283222921906,72.97876636493916
+248575,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,6,False,47.342251687993205,8.570154837001938
+248615,3,1,Esri,True,False,2018.0,False,,,True,2018.0,15.2,False,,,orangitown,aride,7,False,24.930524626068006,66.99001775462392
+248964,2,0,,False,False,,False,,,False,,,,,,melbourne,océanique,8,False,-38.01307463248128,145.21407671473142
+249018,2,0,,False,False,,False,,,False,,,,,,changsha,subtropical humide,1,False,28.211055670589285,112.9786791052899
+249058,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,6,False,51.01625710193706,7.360981564995517
+249074,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,10,False,-23.640189094972442,-46.48692540461216
+250131,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,9,False,41.31899713982277,28.100125861980697
+250145,2,0,,False,False,,False,,,False,,,,,,beijing,continental,5,False,39.966195424178075,116.71408518241198
+250147,2,0,,False,False,,False,,,False,,,,,,london,océanique,8,False,51.507805281115814,-0.4498371792389105
+250185,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,3,False,-22.77648346151916,-43.37652302488393
+250212,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,6,False,51.11608845651259,6.764473983745416
+250286,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,9,False,-22.76851243878312,-43.688267315331274
+250470,2,0,,False,False,,False,,,False,,,,,,beijing,continental,4,False,39.89480671606239,116.41727473005332
+250681,2,1,DW,True,False,2018.0,True,2018.0,71.9,False,,,,,,wuhan,subtropical humide,10,False,30.63199698669124,114.44908770673095
+251035,2,0,,False,False,,False,,,False,,,,,,beijing,continental,3,False,39.93686795448818,116.36307863360791
+251248,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,8,False,40.363074388300106,-3.656485294627043
+251295,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,2,False,-22.98231753697206,-43.20241107998486
+251755,2,0,,False,False,,False,,,False,,,,,,dongying,continental,10,False,37.52651539498903,118.6853571328485
+252516,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,9,False,38.625895780901175,-8.857311497815891
+252595,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,10,True,-22.90437656190501,-43.73571038709095
+253215,2,0,,False,False,,False,,,False,,,,,,amsterdam,océanique,6,False,52.394064622975066,4.941491434279917
+253238,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,5,False,41.917396105386246,12.55816526927003
+253970,2,0,,False,False,,False,,,False,,,,,,melbourne,océanique,8,False,-37.84290592816032,145.2852390617234
+254447,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.516689582673015,121.05616574206728
+254805,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,8,False,-22.88792636658396,-43.828471477613284
+255858,2,0,,False,False,,False,,,False,,,,,,amsterdam,océanique,2,False,52.36436516872066,4.943126453748001
+256391,2,1,DW,True,False,2018.0,True,2018.0,50.7,False,,,,,,dongying,continental,8,False,37.577328024369706,118.59591025441321
+256745,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,8,False,40.38816923855945,-3.679114669589926
+257138,3,0,,False,False,,False,,,False,,,False,,,cairo,aride,2,False,29.844775182791963,31.327122767612526
+258566,2,0,,False,False,,False,,,False,,,,,,hongkong,subtropical humide,1,False,22.281345016208896,114.15082946414456
+259136,2,2,DW+Esri,True,True,2020.0,True,2020.0,46.0,True,2020.0,87.5,,,,london,océanique,9,True,51.18859669794784,-0.7938276958719103
+259269,2,0,,False,False,,False,,,False,,,,,,nanjing,subtropical humide,2,False,32.02794933334321,118.79249089601743
+259759,3,1,Esri,True,False,2018.0,False,,,True,2018.0,53.7,False,,,orangitown,aride,7,False,24.929608711906425,66.9890425880129
+260164,2,0,,False,False,,False,,,False,,,,,,melbourne,océanique,8,False,-38.22067447039022,145.1770280767925
+260749,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,1,False,-23.62314479765403,-46.56710157096088
+260994,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,5,False,50.97150813546564,6.973697057178547
+261032,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,10,False,50.86019194800871,6.985632453016149
+261048,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,6,True,-22.74796971716085,-43.71670401136922
+261627,3,0,,False,False,,False,,,False,,,False,,,islamabad,subtropical humide,6,False,33.52502364686182,73.15621975267752
+262107,2,0,,False,False,,False,,,False,,,,,,paris,océanique,2,False,48.86168375509874,2.3017203536303454
+262492,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,5,False,47.42298191896523,8.507183145686714
+262969,3,0,,False,False,,False,,,False,,,False,,,orangitown,aride,7,False,24.92609180410335,66.99602965547152
+263203,2,0,,False,False,,False,,,False,,,,,,paris,océanique,6,False,48.94496013796513,2.598281389760405
+263592,2,0,,False,False,,False,,,False,,,,,,london,océanique,6,False,51.50589295546507,-0.57365756369782
+264102,2,0,,False,False,,False,,,False,,,,,,paris,océanique,4,False,48.89541806573299,2.380383005927541
+264651,2,0,,False,False,,False,,,False,,,,,,washingtondc,subtropical humide,3,False,38.893472262162824,-76.78062889199461
+264999,2,1,Esri,True,False,2024.0,False,,,True,2024.0,9.0,,,,shanghai,subtropical humide,10,False,31.40721056515608,121.65657164551736
+265114,2,0,,False,False,,False,,,False,,,,,,beijing,continental,3,False,39.94241833735807,116.38994908730871
+265405,2,0,,False,False,,False,,,False,,,,,,beijing,continental,5,True,39.737933868378086,116.11633318620835
+265577,3,0,,False,False,,False,,,False,,,False,,,capetown,méditerranéen,2,True,-33.93335010237403,18.40562033645444
+266259,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,6,False,41.92445283889341,12.387861420951197
+266632,3,1,DW,True,False,2020.0,True,2020.0,15.2,False,,,False,,,capetown,méditerranéen,9,False,-34.06427080712612,18.784046348806275
+266723,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,8,False,33.98179202374236,-118.26287380511899
+266831,2,0,,False,False,,False,,,False,,,,,,london,océanique,5,False,51.52439725579015,-0.04590407623242939
+267390,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,6,False,47.3305691332766,8.574220241361495
+267446,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,2,False,47.37172268986685,8.514283701698778
+267712,2,0,,False,False,,False,,,False,,,,,,dongying,continental,3,False,37.46918426367182,118.45565273275356
+268141,3,0,,False,False,,False,,,False,,,False,,,capetown,méditerranéen,3,False,-33.935132691064425,18.447749672524644
+268257,2,1,DW,True,False,2018.0,True,2018.0,15.2,False,,,,,,amsterdam,océanique,8,False,52.2366990959782,4.7705822649039895
+268264,2,1,DW,True,False,2022.0,True,2022.0,15.8,False,,,,,,washingtondc,subtropical humide,6,False,38.74827243684091,-77.06237316005202
+268413,2,0,,False,False,,False,,,False,,,,,,newyork,subtropical humide,6,False,40.41377208432297,-74.12199205055566
+268682,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,2,False,41.89725475536652,12.501073347089141
+268962,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,9,True,-22.814279466326532,-43.65275558514143
+269244,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,6,False,52.4168362395015,13.230143116564337
+270376,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,3,False,49.12859459872534,-123.18540560387243
+270668,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,2,False,41.923933518708516,12.485560999877544
+270725,2,0,,False,False,,False,,,False,,,,,,melbourne,océanique,3,False,-37.910801897108335,145.0720948979794
+270759,2,1,DW,True,False,2020.0,True,2020.0,12.0,False,,,,,,hongkong,subtropical humide,10,False,22.32852694379935,114.09077791989972
+271526,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,2,False,52.54994929751439,13.423910484745027
+271692,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,10,False,36.0550605229268,120.17667652329861
+271772,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,2,False,52.48695890100474,13.353994532163238
+271975,2,0,,False,False,,False,,,False,,,,,,wuhan,subtropical humide,4,False,30.889270137674643,114.36837887090553
+272103,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,8,False,22.67091390136528,113.92736758536654
+272317,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,10,False,35.64650444305899,139.86440196307476
+272952,3,0,,False,False,,False,,,False,,,False,,,capetown,méditerranéen,2,False,-33.933395662434556,18.407782149929854
+273217,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,6,False,-23.494835493783366,-46.82308292546132
+273380,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,8,False,34.23256961094218,-118.56843268437538
+273534,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,3,False,33.92474312656604,-118.19604050617593
+274139,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,3,False,34.83070040032358,135.6022219315473
+274251,2,1,Esri,True,False,2019.0,False,,,True,2019.0,42.7,,,,shenzhen,subtropical humide,8,False,22.739943793033177,114.04647496930556
+274308,2,0,,False,False,,False,,,False,,,,,,london,océanique,8,False,51.38526604215006,-0.1372760899771249
+274930,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,8,False,40.95126419562589,-4.035354316350696
+275348,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,5,False,50.90620549869325,6.942395915656467
+275972,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,5,False,40.400095711263106,-3.641525483486017
+276008,2,2,DW+Esri,True,True,2024.0,True,2024.0,13.4,True,2024.0,14.2,,,,kyoto,subtropical humide,3,False,34.747570146564044,135.78952747192
+276459,2,0,,False,False,,False,,,False,,,,,,nanjing,subtropical humide,8,False,31.951271552745702,118.79311571358043
+277700,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.534283960366608,121.10796497912439
+278989,2,0,,False,False,,False,,,False,,,,,,melbourne,océanique,6,False,-38.273180012565135,145.02482751035788
+279035,2,0,,False,False,,False,,,False,,,,,,nanjing,subtropical humide,8,False,32.31574650659578,118.7875168554763
+279438,2,0,,False,False,,False,,,False,,,,,,nanjing,subtropical humide,8,False,32.153194531052534,118.8638536726855
+279620,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,5,False,41.821352227086614,12.448645449045827
+279887,2,0,,False,False,,False,,,False,,,,,,changsha,subtropical humide,8,False,28.21931447805117,112.90547738700911
+279903,2,0,,False,False,,False,,,False,,,,,,changsha,subtropical humide,4,False,28.27838059545712,112.87594645684892
+280126,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,3,False,35.682398053509345,139.6716163716027
+280236,2,1,Esri,True,False,2018.0,False,,,True,2018.0,10.6,,,,melbourne,océanique,9,False,-38.250079323283686,145.15572424091965
+280266,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,2,False,41.01079463121475,28.932160641324945
+280587,2,0,,False,False,,False,,,False,,,,,,washingtondc,subtropical humide,8,False,38.86978844216452,-76.85495734589666
+280864,3,0,,False,False,,False,,,False,,,False,,,capetown,méditerranéen,9,False,-33.823584941627395,18.737341744476854
+280881,2,0,,False,False,,False,,,False,,,,,,hongkong,subtropical humide,2,False,22.3307119134439,114.16454826783938
+282374,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,5,False,31.31136639552439,121.40154810307857
+282537,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.689576019613611,121.08992442614388
+282546,2,0,,False,False,,False,,,False,,,,,,hongkong,subtropical humide,2,False,22.373222337617488,114.11311221781534
+282620,2,0,,False,False,,False,,,False,,,,,,newyork,subtropical humide,1,True,40.7531980101578,-73.98723538708151
+282938,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,8,False,47.398472987442645,8.459703230603683
+282968,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,4,False,-23.00161653177478,-43.40213246383357
+283038,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,6,False,47.35073650672183,8.286741029319975
+283631,2,0,,False,False,,False,,,False,,,,,,amsterdam,océanique,2,False,52.379926379701146,4.870343264393681
+283785,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,2,False,41.97495369988434,12.512518944222553
+284316,3,1,DW,True,False,2022.0,True,2022.0,35.6,False,,,False,,,cairo,aride,2,False,30.18277127648854,31.445024933794883
+284329,3,1,DW,True,False,2019.0,True,2019.0,10.1,False,,,False,,,capetown,méditerranéen,9,False,-34.13029638098775,18.898337017074784
+284477,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,2,False,36.37790191785809,120.42472441831332
+285090,2,0,,False,False,,False,,,False,,,,,,newyork,subtropical humide,6,False,40.61563937827452,-74.13117648857701
+285588,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,5,False,45.517464850339984,9.142827739592825
+285748,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,9,True,-23.582143103973895,-46.846820030164984
+285869,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,8,True,45.52202570785224,9.081376724606843
+285905,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,3,False,40.966447517785824,28.65635639567369
+286095,2,0,,False,False,,False,,,False,,,,,,amsterdam,océanique,10,False,52.410086157891094,4.839272098937756
+286554,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,4,True,-23.008167278484297,-43.3366922622652
+286584,2,0,,False,False,,False,,,False,,,,,,hongkong,subtropical humide,1,False,22.364145549070194,114.11582103707448
+286668,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,3,True,35.854981220214185,119.99116458385821
+286971,2,0,,False,False,,False,,,False,,,,,,newyork,subtropical humide,10,False,40.63521299620874,-74.22315970455297
+287280,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.685042522690388,121.08810706740523
+287635,2,0,,False,False,,False,,,False,,,,,,washingtondc,subtropical humide,3,False,38.85454092450277,-77.06543989566704
+288027,2,2,DW+Esri,True,True,2021.0,True,2022.0,12.9,True,2021.0,15.0,,,,melbourne,océanique,6,False,-37.93128653279137,145.48685638882847
+288225,3,0,,False,False,,False,,,False,,,False,,,islamabad,subtropical humide,8,False,33.90605690209362,72.85282628175518
+288954,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,6,False,-22.77995035797117,-43.54887400579619
+289010,2,1,DW,True,False,2020.0,True,2020.0,10.0,False,,,,,,cologne,océanique,5,False,50.74628366705162,7.057151949969037
+289212,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,6,False,41.11351784429073,29.134064470957238
+289408,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,5,True,38.632194632032224,-9.150273522353936
+289516,2,0,,False,False,,False,,,False,,,,,,london,océanique,8,False,51.41731090044154,-0.7595241768753901
+289793,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,8,False,38.723746555849026,-9.329924693664811
+290144,2,0,,False,False,,False,,,False,,,,,,changsha,subtropical humide,2,False,28.20590442420689,113.02238645882187
+290164,2,0,,False,False,,False,,,False,,,,,,london,océanique,8,False,51.5477761218949,-0.3432146239232811
+290233,2,0,,False,False,,False,,,False,,,,,,london,océanique,6,False,51.36522419754805,-0.30977312961230685
+290358,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,2,False,41.01265498848703,28.92864749777759
+290522,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,4,False,22.596103632360148,114.12731719221114
+291304,3,0,,False,False,,False,,,False,,,False,,,cairo,aride,8,False,29.86463438625438,31.327826713987925
+291806,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,6,False,-22.784430262722818,-43.54493051425102
+292860,3,0,,False,False,,False,,,False,,,False,,,cairo,aride,2,False,30.193865485982744,31.467701319126533
+292953,2,0,,False,False,,False,,,False,,,,,,changsha,subtropical humide,10,False,28.225850189368867,112.6824510053992
+293052,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,8,False,33.987384290690784,-118.152530167015
+293258,2,0,,False,False,,False,,,False,,,,,,beijing,continental,3,False,40.42187791223073,115.91884314363779
+293270,3,1,Esri,True,False,2019.0,False,,,True,2019.0,72.2,False,,,orangitown,aride,7,False,24.92408630849856,66.98121236972044
+293521,3,0,,False,False,,False,,,False,,,False,,,capetown,méditerranéen,8,False,-33.97862261343078,18.592547938398624
+293566,2,0,,False,False,,False,,,False,,,,,,hongkong,subtropical humide,8,False,22.278966031319246,114.27100818015417
+294441,2,0,,False,False,,False,,,False,,,,,,washingtondc,subtropical humide,6,False,38.93907662380825,-77.22133105833817
+294444,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,10,False,36.05635459311699,120.23212622077997
+294469,2,0,,False,False,,False,,,False,,,,,,london,océanique,6,False,51.49061689015362,0.11195544445953172
+294828,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,2,False,41.878541543893725,12.510238377783606
+294986,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,2,False,47.3646651165021,8.548782587018685
+294998,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,6,False,49.034196693901954,-122.85259874218578
+295035,2,0,,False,False,,False,,,False,,,,,,beijing,continental,8,False,39.917846584205826,116.8944833913187
+295109,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,8,False,49.173244126573344,-122.66834367323317
+295266,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,3,False,38.77551553868166,-9.121793412310046
+295361,3,0,,False,False,,False,,,False,,,False,,,islamabad,subtropical humide,3,False,33.716465765340864,73.05610009757542
+295468,2,1,DW,True,False,2018.0,True,2018.0,8.9,False,,,,,,nanjing,subtropical humide,4,False,32.01219072157517,119.11293057535613
+296003,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,6,False,40.334055663890474,-3.5161100763460627
+296201,3,1,DW,True,False,2020.0,True,2020.0,32.4,False,,,False,,,riodejaneiro,tropical,6,False,-22.827710219932694,-43.638982358349665
+296262,2,0,,False,False,,False,,,False,,,,,,amsterdam,océanique,2,False,52.36013695699468,4.926785449066228
+296610,2,0,,False,False,,False,,,False,,,,,,hongkong,subtropical humide,4,False,22.347136651771265,114.10865138384966
+296881,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,2,False,41.87592033479741,12.513955204038368
+297305,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,2,False,45.4634057518563,9.179786295317626
+297553,2,1,DW,True,False,2020.0,True,2020.0,19.2,False,,,,,,madrid,méditerranéen,10,False,40.433300673677444,-3.482677330541099
+298001,2,1,DW,True,False,2018.0,True,2018.0,43.6,False,,,,,,shanghai,subtropical humide,7,False,31.260255805000515,121.50217722886926
+298234,2,0,,False,False,,False,,,False,,,,,,wuhan,subtropical humide,1,False,30.57019979074175,114.25829862449537
+298289,3,0,,False,False,,False,,,False,,,False,,,islamabad,subtropical humide,5,False,33.58655926788856,73.05255481795764
+299072,2,0,,False,False,,False,,,False,,,,,,london,océanique,8,False,51.52319162172965,-0.6254843152840687
+299245,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,3,False,49.25102178440995,-123.1157838831809
+299353,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,5,False,31.005861966632892,121.21919506491544
+299783,2,0,,False,False,,False,,,False,,,,,,wuhan,subtropical humide,5,False,30.636078945441568,114.29178843801354
+300122,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.704049572764713,121.09165551387515
+300587,2,0,,False,False,,False,,,False,,,,,,london,océanique,8,False,51.53532353260724,-0.2745123989657345
+300642,3,0,,False,False,,False,,,False,,,False,,,capetown,méditerranéen,7,False,-33.92285697527728,18.84287724147406
+301304,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,2,False,40.4628344055962,-3.6975585755506164
+301404,2,0,,False,False,,False,,,False,,,,,,amsterdam,océanique,5,False,52.40309804279302,4.9389478790371095
+301569,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,6,False,-22.978727339774313,-43.66088491343383
+302043,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,3,True,35.719533488955015,139.86447208817208
+302706,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,6,False,47.3395572526627,8.57150046626207
+302750,2,0,,False,False,,False,,,False,,,,,,london,océanique,1,False,51.52229342553777,-0.0919020655203755
+302904,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,8,False,45.41577813357141,9.119565975444521
+303589,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,8,False,50.915878552037725,7.38585091623153
+303600,2,0,,False,False,,False,,,False,,,,,,amsterdam,océanique,10,True,52.41354289909785,4.848238547532751
+303736,2,1,Esri,True,False,2018.0,False,,,True,2018.0,20.2,,,,melbourne,océanique,6,False,-37.78680195335524,145.20931766114032
+303924,2,0,,False,False,,False,,,False,,,,,,changsha,subtropical humide,1,False,28.164187178686444,112.97476122808047
+304485,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,3,False,49.20587939377076,-122.77246307809935
+304669,3,0,,False,False,,False,,,False,,,False,,,cairo,aride,8,False,30.255098871419385,31.457397693676015
+305521,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,8,False,35.99754232012441,120.14545724050404
+306008,3,0,,False,False,,False,,,False,,,False,,,capetown,méditerranéen,3,False,-34.017682703796865,18.472347293867482
+306248,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,8,False,40.49847424119499,-3.8867469613723147
+306337,2,0,,False,False,,False,,,False,,,,,,beijing,continental,8,False,39.76237138254211,116.41956007286244
+306341,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,8,False,-22.810625667212772,-43.273834122399485
+306652,2,0,,False,False,,False,,,False,,,,,,dongying,continental,3,False,37.73330655142149,118.45173067681118
+306952,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,3,False,35.73399580406144,139.69066322952344
+306969,3,0,,False,False,,False,,,False,,,False,,,cairo,aride,8,False,30.11554282261637,31.40664133587705
+307050,2,0,,False,False,,False,,,False,,,,,,changsha,subtropical humide,8,False,28.236724668666348,113.13199249328918
+307479,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,8,False,35.635082942750614,139.89659126976267
+307762,2,2,DW+Esri,True,True,2019.0,True,2022.0,46.2,True,2019.0,45.9,,,,qingdao,continental,3,False,36.195534892371946,120.28838652966238
+308011,2,0,,False,False,,False,,,False,,,,,,nanjing,subtropical humide,4,False,31.999917094178173,118.73267031196852
+308090,3,1,DW,True,False,2024.0,True,2024.0,33.1,False,,,False,,,orangitown,aride,7,False,24.92337080215408,66.99508367743336
+308174,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,2,False,45.47233757826798,9.219474365141007
+308416,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,3,False,49.23394259437893,-123.1033812093075
+308452,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,9,False,38.62319220791335,-8.857316855243875
+308499,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,3,False,35.73299782484925,139.68183373573905
+308523,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,3,False,49.13319928633434,-122.90165615817277
+308807,3,0,,False,False,,False,,,False,,,False,,,orangitown,aride,7,False,24.980245392946134,66.9951526215437
+308926,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,3,False,34.97806960763355,135.69861198737155
+309784,2,0,,False,False,,False,,,False,,,,,,paris,océanique,2,False,48.870950407269284,2.34795675468682
+310622,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,8,False,34.00476747976381,-118.12569390325216
+310839,3,0,,False,False,,False,,,False,,,False,,,capetown,méditerranéen,6,False,-34.048927510194495,18.457339792973862
+311757,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,9,False,38.57456499872856,-9.107677360281006
+312059,2,1,Esri,True,False,2018.0,False,,,True,2018.0,11.7,,,,vancouver,océanique,10,False,49.16651185373518,-122.94685869520359
+312690,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,2,False,38.71778843017396,-9.164256042041005
+313440,2,0,,False,False,,False,,,False,,,,,,newyork,subtropical humide,3,False,40.620790378872506,-73.98923802667237
+313605,3,0,,False,False,,False,,,False,,,False,,,cairo,aride,2,False,30.091885876278365,31.249310639210943
+313626,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,8,False,22.679249657601343,114.1333677125095
+313691,2,0,,False,False,,False,,,False,,,,,,beijing,continental,2,False,39.95227898122486,116.38049599954142
+314380,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,6,True,52.37001659907964,13.631565564427087
+314717,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,2,False,50.94340099577259,6.960683876957684
+314942,3,2,DW+Esri,True,True,2018.0,True,2023.0,32.6,True,2018.0,98.9,False,,,cairo,aride,2,False,29.8945962847897,31.07674049706032
+314952,2,0,,False,False,,False,,,False,,,,,,hongkong,subtropical humide,3,False,22.474688165653703,114.04546067108116
+315142,2,1,Esri,True,False,2020.0,False,,,True,2020.0,16.9,,,,berlin,océanique,5,False,52.49516936336963,13.498052026186897
+315386,3,0,,False,False,,False,,,False,,,False,,,orangitown,aride,7,False,24.941341969420854,66.98885208816085
+316274,2,1,Esri,True,False,2018.0,False,,,True,2018.0,75.5,,,,newyork,subtropical humide,9,False,40.89069883746325,-73.61003627173598
+316375,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,2,False,41.04376728895364,28.843894849936838
+317419,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,6,False,22.59870145198562,114.02228358057894
+317562,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,8,False,38.78046264322356,-9.349757804863339
+317891,3,0,,False,False,,False,,,False,,,False,,,cairo,aride,10,True,30.27668347547332,31.377016237799864
+318372,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,5,False,52.47569930570941,13.320548019206779
+319284,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,2,False,35.69185714313115,139.7996589274452
+319304,2,1,Esri,True,False,2022.0,False,,,True,2022.0,17.7,,,,wuhan,subtropical humide,8,False,30.39749747755886,114.27750900830246
+319498,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,2,False,52.50811279863357,13.323733126284283
+320163,2,0,,False,False,,False,,,False,,,,,,nanjing,subtropical humide,5,False,32.09461635377412,118.9209374854202
+320370,2,0,,False,False,,False,,,False,,,,,,dongying,continental,5,False,37.42764776649354,118.66618570895854
+320505,2,0,,False,False,,False,,,False,,,,,,paris,océanique,6,False,48.91642086124831,2.441544728060099
+320598,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,8,False,-23.507978444281143,-46.698909043216766
+320697,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,5,False,51.188229829312796,7.191747192074377
+320771,2,1,DW,True,False,2018.0,True,2018.0,9.7,False,,,,,,amsterdam,océanique,8,False,52.25712470044382,4.787513393092329
+321054,2,0,,False,False,,False,,,False,,,,,,dongying,continental,3,False,37.350974357461325,118.46691490765278
+321138,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,3,False,-22.854914749960862,-43.36292481908227
+321389,2,0,,False,False,,False,,,False,,,,,,paris,océanique,2,False,48.88255836943839,2.3328018433522515
+321746,2,0,,False,False,,False,,,False,,,,,,london,océanique,1,False,51.52405116452835,-0.09346311093382804
+321839,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,8,False,45.51615185496094,9.338715951780957
+322660,2,0,,False,False,,False,,,False,,,,,,wuhan,subtropical humide,10,False,30.603769740342194,114.45955113094462
+322679,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,8,False,47.41412179117394,8.540406516415885
+323935,3,1,DW,True,False,2021.0,True,2021.0,17.4,False,,,False,,,islamabad,subtropical humide,3,False,33.71243266682115,73.02921612106239
+324252,2,0,,False,False,,False,,,False,,,,,,dongying,continental,10,False,37.563751769359065,118.53221716917423
+324268,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,6,False,-22.805182266074613,-43.64505143234337
+324860,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,8,False,45.39936232937244,9.251134074255281
+325063,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,6,False,50.873607288608106,7.321928363543315
+325193,2,0,,False,False,,False,,,False,,,,,,hongkong,subtropical humide,10,False,22.37774358962889,113.91912728489501
+325371,2,0,,False,False,,False,,,False,,,,,,paris,océanique,6,False,49.02885437725355,1.7508109624361785
+325508,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,8,False,45.442611147026135,9.230867126200964
+325598,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,3,False,-23.52171154158478,-46.50517840548393
+325747,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,3,True,45.500549472550574,9.428221223777916
+326478,3,0,,False,False,,False,,,False,,,False,,,cairo,aride,2,False,29.96439323148565,31.09922940012246
+326519,2,0,,False,False,,False,,,False,,,,,,dongying,continental,4,False,37.45479866115649,118.52433841525672
+326951,3,0,,False,False,,False,,,False,,,False,,,saopaulo,subtropical humide,1,False,-23.565439897741708,-46.64576780587135
+328559,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,5,False,52.498820210822686,13.502347230595857
+328831,2,0,,False,False,,False,,,False,,,,,,washingtondc,subtropical humide,10,False,38.81291902704962,-77.02392876557518
+328941,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,3,False,35.02021475314563,135.73843026522232
+328975,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.516712628887666,121.05894848125807
+329163,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,8,False,40.797286142468884,29.45459184263571
+329299,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,3,False,-22.86934251424308,-43.360802797472644
+329434,2,1,DW,True,False,2025.0,True,2025.0,9.4,False,,,,,,beijing,continental,3,False,40.359448036642775,116.56521726470669
+329607,2,2,DW+Esri,True,True,2023.0,True,2023.0,24.8,True,2023.0,23.8,,,,amsterdam,océanique,8,False,52.226923694380815,4.762872073431862
+329669,2,0,,False,False,,False,,,False,,,,,,nanjing,subtropical humide,10,True,32.20387700722271,118.91262295993569
+329827,2,0,,False,False,,False,,,False,,,,,,zurich,océanique,2,False,47.3753607467474,8.52352288892308
+330101,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,6,False,40.327775527080846,-3.5101764718561075
+331364,2,0,,False,False,,False,,,False,,,,,,wuhan,subtropical humide,4,False,30.473657629053662,114.40185071030153
+331404,2,1,DW,True,False,2025.0,True,2025.0,8.5,False,,,,,,rome,méditerranéen,6,True,42.028268589885194,12.359455249093454
+331489,2,0,,False,False,,False,,,False,,,,,,paris,océanique,6,False,48.651306154977725,2.3236387033288346
+331760,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,6,False,-22.74061866216745,-43.70119248866871
+332013,2,2,DW+Esri,True,True,2019.0,True,2019.0,12.1,True,2019.0,35.2,,,,changsha,subtropical humide,9,False,28.15692707854846,113.09884598409622
+332684,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.541483253773961,121.10419259782012
+332700,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,2,False,45.47144718424312,9.21435361256064
+332836,2,1,DW,True,False,2022.0,True,2022.0,18.7,False,,,,,,newyork,subtropical humide,8,False,40.65933746981899,-73.78282571457213
+333037,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,6,False,52.43199632766253,13.47960715288097
+333493,2,0,,False,False,,False,,,False,,,,,,changsha,subtropical humide,4,False,28.16781844525659,113.03490734211806
+333845,2,1,DW,True,False,2018.0,True,2018.0,36.8,False,,,,,,dongying,continental,10,False,37.52191346832455,118.69204289290414
+333858,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,3,False,36.19293389344407,120.29292377199566
+334124,2,0,,False,False,,False,,,False,,,,,,hongkong,subtropical humide,5,False,22.246500448422236,114.17913138993833
+334302,2,0,,False,False,,False,,,False,,,,,,paris,océanique,2,False,48.84682881888972,2.3782566656610538
+334733,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,5,False,52.53068974710299,13.60888476030067
+335052,2,0,,False,False,,False,,,False,,,,,,london,océanique,2,False,51.53304080995153,0.04581596499446469
+335411,2,1,DW,True,False,2025.0,True,2025.0,11.4,False,,,,,,cologne,océanique,6,False,50.872552500200925,6.972306829769127
+336075,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,2,False,-22.97223022055196,-43.188891080722144
+336088,3,1,Esri,True,False,2022.0,False,,,True,2022.0,100.0,False,,,orangitown,aride,7,False,24.934876693353246,66.97806635280523
+336229,2,0,,False,False,,False,,,False,,,,,,shenzhen,subtropical humide,1,False,22.542627215268638,114.11482259405324
+337047,2,0,,False,False,,False,,,False,,,,,,milan,subtropical humide,6,False,45.500987287844126,9.288705275788061
+337063,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,10,False,-22.90707820391457,-43.73471038408647
+337178,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,6,False,50.70892895870841,6.686165518699678
+337247,3,2,DW+Esri,True,True,2018.0,True,2021.0,88.1,True,2018.0,13.1,False,,,cairo,aride,3,False,29.93131856422969,31.0584255360167
+337631,2,1,DW,True,False,2018.0,True,2018.0,32.7,False,,,,,,hongkong,subtropical humide,4,False,22.30507587450857,114.22894672328091
+337836,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,5,False,52.533455144315916,13.614694766173745
+338084,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,8,False,36.00207107162638,120.14640303060783
+338275,2,1,DW,True,False,2019.0,True,2019.0,25.2,False,,,,,,wuhan,subtropical humide,10,False,30.62315540464033,114.442518795627
+338285,3,1,OB,True,False,2023.0,False,,,False,,,True,2023.0,5.0,capetown,méditerranéen,9,False,-34.03163713242874,18.53798881608256
+338342,2,0,,False,False,,False,,,False,,,,,,madrid,méditerranéen,6,False,40.45596843148478,-3.638518451064447
+339046,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,10,False,36.2068850606217,120.35249540456527
+339136,2,0,,False,False,,False,,,False,,,,,,amsterdam,océanique,6,False,52.4140996747046,4.690925109177806
+339153,2,0,,False,False,,False,,,False,,,,,,wuhan,subtropical humide,4,False,30.49601434426395,114.40887618158632
+339352,2,0,,False,False,,False,,,False,,,,,,wuhan,subtropical humide,10,False,30.6269514003768,114.43535550832858
+340337,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,8,False,35.591473535403566,139.7691494983608
+340353,2,0,,False,False,,False,,,False,,,,,,newyork,subtropical humide,9,False,40.74023941327783,-74.47658287697526
+340436,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,1,False,36.08827353419942,120.36869591504133
+340892,3,0,,False,False,,False,,,False,,,False,,,cairo,aride,8,False,29.95351572723539,31.29318510937672
+341548,2,0,,False,False,,False,,,False,,,,,,vancouver,océanique,8,False,49.17326747335946,-122.67657529075954
+341604,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,2,False,35.70092654919973,139.80504949834636
+341754,2,2,DW+Esri,True,True,2018.0,True,2018.0,47.7,True,2019.0,17.0,,,,dongying,continental,10,False,37.412876268047285,118.87036932863637
+341755,3,0,,False,False,,False,,,False,,,False,,,cairo,aride,8,False,30.13265738896414,31.40429043421778
+342373,3,1,Esri,True,False,2019.0,False,,,True,2019.0,12.6,False,,,orangitown,aride,7,False,24.9241933555958,66.98913047055949
+343452,3,1,Esri,True,False,2020.0,False,,,True,2020.0,25.6,False,,,cairo,aride,8,False,30.12104334125941,31.413818275970904
+343907,3,0,,False,False,,False,,,False,,,False,,,islamabad,subtropical humide,8,False,33.65481147866033,73.03484415532083
+344186,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,2,False,41.039570058966646,28.880657223280327
+344794,2,0,,False,False,,False,,,False,,,,,,lisbon,méditerranéen,2,False,38.73943371018642,-9.151648624593637
+344871,3,0,,False,False,,False,,,False,,,False,,,riodejaneiro,tropical,5,True,-22.808682589933856,-43.18034604559671
+345203,2,0,,False,False,,False,,,False,,,,,,hongkong,subtropical humide,4,False,22.405784278108797,113.96533457822731
+345374,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,8,False,34.04384886315226,-117.98537456676435
+345407,2,1,DW,True,False,2022.0,True,2022.0,15.5,False,,,,,,newyork,subtropical humide,9,False,41.03836341086063,-74.16252243731755
+345613,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,8,False,31.18122374513256,121.11729233485063
+345755,3,2,DW+Esri,True,True,2019.0,True,2021.0,18.5,True,2019.0,51.1,False,,,islamabad,subtropical humide,9,False,33.65284029717132,73.14055858133713
+345963,3,0,,False,False,,False,,,False,,,False,,,cairo,aride,2,False,30.052529706629723,31.345421182322237
+346280,3,0,,False,False,,False,,,False,,,False,,,islamabad,subtropical humide,6,False,33.71962514613089,73.08516436749802
+346572,2,0,,False,False,,False,,,False,,,,,,rome,méditerranéen,2,False,41.85180807617088,12.565481089025042
+346711,2,0,,False,False,,False,,,False,,,,,,kyoto,subtropical humide,3,False,34.71941557412239,135.81983902986198
+347369,2,0,,False,False,,False,,,False,,,,,,losangeles,méditerranéen,3,False,34.28353549726909,-118.53135720164958
+347623,2,0,,False,False,,False,,,False,,,,,,washingtondc,subtropical humide,3,False,38.82486548915309,-77.01044481132463
+348634,2,0,,False,False,,False,,,False,,,,,,amsterdam,océanique,5,False,52.40302565702307,4.943355017927412
+348743,2,0,,False,False,,False,,,False,,,,,,shanghai,subtropical humide,6,False,31.322378867575353,121.83853760922611
+349413,2,1,DW,True,False,2018.0,True,2018.0,15.4,False,,,,,,nanjing,subtropical humide,9,False,32.26685402613461,118.59971814042682
+349656,2,0,,False,False,,False,,,False,,,,,,cologne,océanique,5,False,51.20519428766034,6.675691602587481
+350118,2,0,,False,False,,False,,,False,,,,,,qingdao,continental,8,False,36.26600283718506,120.33603194876775
+350458,2,0,,False,False,,False,,,False,,,,,,tokyo,subtropical humide,3,False,35.72919924527424,139.74823716596643
+350606,2,0,,False,False,,False,,,False,,,,,,melbourne,océanique,6,False,-38.32714815680677,144.72137253076932
+350711,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,3,False,41.06058520782862,28.344537400407877
+350841,2,0,,False,False,,False,,,False,,,,,,berlin,océanique,8,False,52.45687048728294,13.388969184649028
+350983,3,0,,False,False,,False,,,False,,,False,,,quezon,tropical,7,False,14.535202600659554,121.10981265770684
+351031,3,1,Esri,True,False,2024.0,False,,,True,2024.0,8.6,False,,,cairo,aride,9,True,30.403283502532076,31.066843340837302
+352262,2,0,,False,False,,False,,,False,,,,,,istanbul,méditerranéen,10,False,40.766841477802984,29.765044157760137

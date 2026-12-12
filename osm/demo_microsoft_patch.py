@@ -131,6 +131,71 @@ def batiments_microsoft(bbox):
     return batiments
 
 
+def _lire_tuile(chemin, bboxes):
+    """Bâtiments d'une tuile locale pour plusieurs patches : {clé: liste}. Fonction de module (multiprocessus)."""
+    resultats = {cle: [] for cle in bboxes}
+    carres = {cle: box(bb[1], bb[0], bb[3], bb[2]) for cle, bb in bboxes.items()}
+    with gzip.open(chemin, "rt") as fichier:
+        for ligne in fichier:
+            point = PREMIER_POINT.search(ligne)
+            if point is None:
+                continue
+            lon, lat = float(point.group(1)), float(point.group(2))
+            proches = [cle for cle, bb in bboxes.items()
+                       if bb[1] - MARGE_DEG < lon < bb[3] + MARGE_DEG and bb[0] - MARGE_DEG < lat < bb[2] + MARGE_DEG]
+            if not proches:
+                continue
+            objet = json.loads(ligne)
+            polygone = shape(objet["geometry"])
+            hauteur = objet["properties"].get("height", -1)
+            confiance = objet["properties"].get("confidence", -1)
+            for cle in proches:
+                if polygone.intersects(carres[cle]):
+                    resultats[cle].append({
+                        "geometrie": polygone.intersection(carres[cle]),
+                        "hauteur_m": hauteur if hauteur is not None and hauteur > 0 else None,
+                        "confiance": confiance if confiance is not None and confiance >= 0 else None,
+                        "geometrie_entiere": polygone,      # non découpée : pour savoir si le bâtiment est entier
+                    })
+    return resultats
+
+
+def batiments_microsoft_lot(bboxes, processus=6):
+    """Comme batiments_microsoft(), pour plusieurs patches à la fois : chaque tuile n'est lue qu'une fois.
+
+    bboxes : dictionnaire {clé: (s, o, n, e)}. Renvoie {clé: liste de bâtiments}.
+    Les tuiles sont téléchargées en parallèle (threads), puis lues en parallèle (processus) :
+    lire une tuile prend de 20 s à 1 min.
+    """
+    from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
+
+    resultats = {cle: [] for cle in bboxes}
+    par_url = {}
+    for cle, bbox in bboxes.items():
+        for url in urls_des_tuiles(tuiles_du_patch(bbox)):
+            par_url.setdefault(url, []).append(cle)
+    def telecharger(url):
+        for essai in range(3):                 # coupure réseau : on réessaie deux fois
+            try:
+                return fichier_local(url)
+            except Exception as erreur:
+                print(f"  tuile {url.rsplit('/', 1)[-1][:20]} : essai {essai + 1} raté ({erreur!r})"[:200])
+        return None
+
+    with ThreadPoolExecutor(processus) as pool:
+        chemins = dict(zip(par_url, pool.map(telecharger, par_url)))
+    echecs = {cle for url, cles in par_url.items() if chemins[url] is None for cle in cles}
+    with ProcessPoolExecutor(processus) as pool:
+        futurs = [pool.submit(_lire_tuile, chemins[url], {cle: bboxes[cle] for cle in cles})
+                  for url, cles in par_url.items() if chemins[url] is not None]
+        for futur in futurs:
+            for cle, bats in futur.result().items():
+                resultats[cle] += bats
+    for cle in echecs:                         # une tuile manque : le patch est en échec (None), pas vide
+        resultats[cle] = None
+    return resultats
+
+
 def resumer(batiments):
     """Aperçu : nombre, part des hauteurs connues, et confiance du modèle."""
     hauteurs = sorted(b["hauteur_m"] for b in batiments if b["hauteur_m"] is not None)

@@ -1,0 +1,10 @@
+produit,méthode,précision,F1 macro
+esa2021,règles,0.671,0.649
+esri2017,règles,0.557,0.523
+esri2021,règles,0.553,0.511
+dw2017,règles,0.611,0.586
+esa2021,arbre (CV par ville),0.557,0.544
+esri2017,arbre (CV par ville),0.541,0.505
+esri2021,arbre (CV par ville),0.493,0.492
+dw2017,arbre (CV par ville),0.62,0.6
+tous,arbre (CV par ville),0.597,0.577

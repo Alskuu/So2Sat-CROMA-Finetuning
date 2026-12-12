@@ -129,6 +129,31 @@ def carte_hauteurs(bbox, annee=2023):
     return np.array(tableau["classe"])
 
 
+def hauteurs_pixels(x0, y0, epsg, annee=2023, taille_px_m=2, cote_m=COTE_M):
+    """Présence et hauteur sur une grille alignée sur le patch So2Sat, dans sa projection UTM.
+
+    x0, y0 : coin nord-ouest du patch en mètres UTM (code EPSG `epsg`).
+    Renvoie deux tableaux (n x n, ligne 0 = bord nord), avec n = cote_m / taille_px_m :
+      presence : confiance building_presence (0 à 1)
+      hauteur  : building_height en mètres
+    Sert à lire la hauteur Open Buildings sous l'empreinte d'un bâtiment d'une autre source.
+    """
+    initialiser_ee()
+    n = int(round(cote_m / taille_px_m))
+    image = image_annee(annee).select(["building_presence", "building_height"]).unmask(0)
+    tableau = ee.data.computePixels({
+        "expression": image,
+        "fileFormat": "NUMPY_NDARRAY",
+        "grid": {
+            "dimensions": {"width": n, "height": n},
+            "affineTransform": {"scaleX": taille_px_m, "shearX": 0, "translateX": x0,
+                                "shearY": 0, "scaleY": -taille_px_m, "translateY": y0},
+            "crsCode": f"EPSG:{epsg}",
+        },
+    })
+    return np.array(tableau["building_presence"]), np.array(tableau["building_height"])
+
+
 def evolution(bbox):
     """Étape 5 : surface bâtie et nombre de bâtiments pour chaque année de 2016 à 2023."""
     lignes = []

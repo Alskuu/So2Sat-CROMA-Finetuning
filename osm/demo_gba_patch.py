@@ -84,6 +84,7 @@ def batiments_gba(bbox):
                 "hauteur_m": hauteur if hauteur is not None and hauteur > 0 else None,
                 "variance": proprietes.get("var"),
                 "origine": proprietes.get("source"),
+                "geometrie_entiere": polygone,      # non découpée : pour savoir si le bâtiment est entier
             })
     return batiments
 

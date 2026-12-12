@@ -1,0 +1,46 @@
+variante,climat,référence,n,mae,classe_ok_pct
+les deux dans la moyenne,continental,osm_mesure,1,90.65592237270495,100.0
+les deux dans la moyenne,méditerranéen,gouv,198,7.9478957494211375,48.98989898989899
+les deux dans la moyenne,méditerranéen,osm_mesure,299,2.6814917707120642,93.31103678929766
+les deux dans la moyenne,océanique,gouv,1124,3.2653499775734347,78.38078291814946
+les deux dans la moyenne,océanique,osm_mesure,2,69.61081401478921,100.0
+les deux dans la moyenne,subtropical humide,gouv,283,2.598668820909372,86.57243816254417
+les deux dans la moyenne,subtropical humide,osm_mesure,441,7.419644269538161,70.29478458049887
+les deux dans la moyenne,tropical,osm_mesure,240,6.683690978459977,37.916666666666664
+les deux dans la moyenne,TOUS,toutes,2588,4.593181049859812,73.64760432766614
+moyenne + 3D-GloBFP,continental,osm_mesure,1,92.07428143130619,100.0
+moyenne + 3D-GloBFP,méditerranéen,gouv,198,7.897473838628073,48.484848484848484
+moyenne + 3D-GloBFP,méditerranéen,osm_mesure,299,1.7606115920916545,93.31103678929766
+moyenne + 3D-GloBFP,océanique,gouv,1124,3.362140528189492,79.35943060498221
+moyenne + 3D-GloBFP,océanique,osm_mesure,2,59.64520826582989,100.0
+moyenne + 3D-GloBFP,subtropical humide,gouv,283,2.4774458176119674,86.21908127208481
+moyenne + 3D-GloBFP,subtropical humide,osm_mesure,441,9.308937849524717,75.51020408163265
+moyenne + 3D-GloBFP,tropical,osm_mesure,240,4.292382346895619,85.83333333333333
+moyenne + 3D-GloBFP,TOUS,toutes,2588,4.60473873995798,79.3276661514683
+moyenne + GHS-OBAT,continental,osm_mesure,1,93.57327896123438,100.0
+moyenne + GHS-OBAT,méditerranéen,gouv,198,8.062026701185069,48.484848484848484
+moyenne + GHS-OBAT,méditerranéen,osm_mesure,299,2.098566970695405,92.97658862876254
+moyenne + GHS-OBAT,océanique,gouv,1124,3.1572142354542567,79.53736654804271
+moyenne + GHS-OBAT,océanique,osm_mesure,2,75.22733869127524,50.0
+moyenne + GHS-OBAT,subtropical humide,gouv,283,2.3466221768331157,87.27915194346289
+moyenne + GHS-OBAT,subtropical humide,osm_mesure,441,7.505818286726146,75.05668934240363
+moyenne + GHS-OBAT,tropical,osm_mesure,240,5.976645757641749,47.083333333333336
+moyenne + GHS-OBAT,TOUS,toutes,2588,4.414623064293262,75.77279752704791
+sans les deux,continental,osm_mesure,1,97.5478630065918,100.0
+sans les deux,méditerranéen,gouv,198,7.924857649216872,48.484848484848484
+sans les deux,méditerranéen,osm_mesure,299,1.5751410998900879,92.97658862876254
+sans les deux,océanique,gouv,1124,3.2239624123478694,80.0711743772242
+sans les deux,océanique,osm_mesure,2,69.64734254183759,100.0
+sans les deux,subtropical humide,gouv,283,2.211387774312664,87.27915194346289
+sans les deux,subtropical humide,osm_mesure,441,8.831124357248251,76.87074829931973
+sans les deux,tropical,osm_mesure,240,3.8055075435307675,90.0
+sans les deux,TOUS,toutes,2588,4.3795732979542885,80.33230293663061
+dernier recours (retenu),continental,osm_mesure,1,97.5478630065918,100.0
+dernier recours (retenu),méditerranéen,gouv,198,7.924857649216872,48.484848484848484
+dernier recours (retenu),méditerranéen,osm_mesure,299,1.5751410998900879,92.97658862876254
+dernier recours (retenu),océanique,gouv,1124,3.2239624123478694,80.0711743772242
+dernier recours (retenu),océanique,osm_mesure,2,69.64734254183759,100.0
+dernier recours (retenu),subtropical humide,gouv,283,2.211387774312664,87.27915194346289
+dernier recours (retenu),subtropical humide,osm_mesure,441,8.831124357248251,76.87074829931973
+dernier recours (retenu),tropical,osm_mesure,240,3.8055075435307675,90.0
+dernier recours (retenu),TOUS,toutes,2588,4.3795732979542885,80.33230293663061
