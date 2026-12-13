@@ -10,12 +10,6 @@ Designed for two environments:
     - French supercomputer (Jean Zay-style SLURM cluster) -> multi-GPU via DDP,
       and checkpoint/resume on SIGTERM so a preempted/requeued job picks back up
 
-=====================================================================
-ASSUMPTIONS - I don't have your exact model-loading / dataset code from
-the probing session, so three things below are marked TODO. Paste your
-`load_croma(...)` function and `So2SatDataset` and I'll wire them in
-exactly instead of guessing.
-=====================================================================
     1. `load_croma_backbone(checkpoint_path, size)` loads the pretrained
        CROMA encoder the SAME way your feature-extraction script did.
     2. `So2SatDataset` yields a dict {"s1": Tensor[2,H,W], "s2": Tensor[12,H,W],
